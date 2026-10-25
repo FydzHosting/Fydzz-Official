@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="dark">
+<html lang="id" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -395,6 +395,57 @@
             .hero-banner { height: 260px; }
             .cursor-glow { display: none; }
         }
+
+
+        /* Neo-Brutalism refresh — bold ink borders, paper grid, offset shadows */
+        :root[data-theme="dark"], :root[data-theme="light"] {
+            --bg-dark: #f8f7f2; --bg-secondary: #ffffff; --card-bg: #ffffff;
+            --card-bg-hover: #fffdf6; --card-border: #171717;
+            --accent-cyan: #ffd83d; --accent-blue: #ff7b35; --accent-purple: #35e4b2;
+            --accent-pink: #ff7b35; --text-main: #171717; --text-sub: #55545a;
+            --text-muted: #77747b; --input-bg: #ffffff; --modal-bg: #ffffff;
+            --shadow-color: rgba(0,0,0,.16); --code-bg: #171717;
+        }
+        * { transition: background-color .18s ease, color .18s ease, border-color .18s ease, box-shadow .18s ease; }
+        body { background-color:#f8f7f2; background-image:linear-gradient(rgba(25,25,25,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(25,25,25,.055) 1px,transparent 1px); background-size:32px 32px; background-attachment:fixed; }
+        .hero-banner { height:230px; background:#fff; border-bottom:5px solid #171717; }
+        .widget-box,.theme-btn,.profile-card,.card-box,.project-card,.price-card,.skill-item,.info-item,.social-btn,.faq-item,.spotify-player,.cli-btn,.code-box,.console-box { backdrop-filter:none; border:3px solid #171717; border-radius:20px; box-shadow:5px 5px 0 #171717; }
+        .widget-box { background:#35e4b2; color:#171717; font-weight:800; border-radius:14px; }
+        .theme-btn { background:#ffd83d; border-radius:14px; width:48px; height:48px; color:#171717; box-shadow:4px 4px 0 #171717; }
+        .dashboard-grid { gap:28px; }
+        .profile-card { background:#fff; border-radius:24px; }
+        .avatar-box { border-radius:22px; background:#ffd83d; border:3px solid #171717; box-shadow:5px 5px 0 #171717; animation:none; }
+        .avatar-box img { border-radius:16px; }
+        .discord-status { background:#35e4b2; color:#171717; border:2px solid #171717; border-radius:10px; }
+        .role-typing,.skill-item i,.social-btn i,.section-title i { color:#171717; }
+        .section-title i { background:#ffd83d; border:3px solid #171717; border-radius:12px; box-shadow:3px 3px 0 #171717; }
+        .card-box { background:#fff; }
+        .info-item { border-radius:10px; box-shadow:3px 3px 0 #171717; }
+        .social-btn { background:#fff; border-radius:12px; box-shadow:3px 3px 0 #171717; }
+        .social-btn:hover { background:#35e4b2; border-color:#171717; transform:translate(-2px,-2px); box-shadow:5px 5px 0 #171717; }
+        .skill-item { background:#fff; border-radius:12px; box-shadow:3px 3px 0 #171717; }
+        .tab-btn { background:#fff; border:2px solid #171717; border-radius:10px; color:#171717; box-shadow:3px 3px 0 #171717; }
+        .tab-btn.active { background:#ffd83d; color:#171717; border-color:#171717; }
+        .project-card { background:#fff; border-radius:18px; box-shadow:5px 5px 0 #171717; }
+        .project-card:hover { background:#fffdf6; border-color:#171717; transform:translate(-2px,-2px); box-shadow:7px 7px 0 #171717; }
+        .status-badge { border:2px solid #171717; border-radius:8px; }
+        .status-active { background:#35e4b2; color:#171717; border-color:#171717; }
+        .status-dev { background:#ffd83d; color:#171717; border-color:#171717; }
+        .btn-launch { background:#ff7b35; color:#171717; border:3px solid #171717; border-radius:12px; box-shadow:4px 4px 0 #171717; }
+        .btn-launch:hover { background:#ffd83d; color:#171717; }
+        .price-card { background:#fff; }
+        .price-card .price { color:#171717; }
+        .faq-question { color:#171717; }
+        .faq-answer { border-top:2px solid #171717; }
+        .wa-form input,.wa-form select,.wa-form textarea { background:#fff; color:#171717; border:3px solid #171717; border-radius:12px; }
+        .wa-form button { background:#35e4b2; color:#171717; border:3px solid #171717; border-radius:12px; box-shadow:4px 4px 0 #171717; }
+        .spotify-player { background:#fff; border-color:#171717; box-shadow:4px 4px 0 #171717; }
+        .player-btn { background:#ffd83d; border:2px solid #171717; border-radius:10px; }
+        .cli-btn { background:#ffd83d; color:#171717; border-color:#171717; border-radius:12px; box-shadow:4px 4px 0 #171717; }
+        .toast { background:#35e4b2; color:#171717; border:3px solid #171717; border-radius:12px; box-shadow:4px 4px 0 #171717; }
+        footer { color:#55545a; }
+        @media(max-width:600px) { .wrapper{padding:0 14px}.hero-banner{height:190px;padding:16px}.dashboard-grid{margin-top:-35px}.profile-card,.card-box{padding:20px}.projects-grid{grid-template-columns:1fr}.spotify-player{right:12px;bottom:12px;max-width:calc(100vw - 24px)}.cli-btn{right:12px;bottom:82px} }
+
     </style>
 </head>
 <body>
@@ -535,6 +586,34 @@
                             <a href="https://all-tools-rimuru.web.id" target="_blank" class="btn-launch ripple">
                                 Buka Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </a>
+                        </div>
+
+                        <div class="project-card tilt-card" data-category="tools">
+                            <div><div class="project-header-row"><span class="status-badge status-active">ONLINE</span><span>01</span></div>
+                                <h3 style="font-size:1.15rem;color:var(--text-main);">Fydz Scraper</h3>
+                                <p style="font-size:.85rem;color:var(--text-sub);margin-top:8px;">Website scraper untuk mengambil source code halaman website yang dapat diakses publik.</p>
+                            </div><a href="https://fydz-scraper.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-launch ripple">Buka Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+
+                        <div class="project-card tilt-card" data-category="web">
+                            <div><div class="project-header-row"><span class="status-badge status-active">ONLINE</span><span>02</span></div>
+                                <h3 style="font-size:1.15rem;color:var(--text-main);">FydzDL</h3>
+                                <p style="font-size:.85rem;color:var(--text-sub);margin-top:8px;">Website downloader FydzDL untuk membantu proses unduh media melalui tautan yang didukung.</p>
+                            </div><a href="https://fydzdl.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-launch ripple">Buka Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+
+                        <div class="project-card tilt-card" data-category="web">
+                            <div><div class="project-header-row"><span class="status-badge status-active">ONLINE</span><span>03</span></div>
+                                <h3 style="font-size:1.15rem;color:var(--text-main);">Fydz AI</h3>
+                                <p style="font-size:.85rem;color:var(--text-sub);margin-top:8px;">Proyek website AI buatan Fydz Official dengan antarmuka untuk mencoba fitur kecerdasan buatan.</p>
+                            </div><a href="https://fydzai.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-launch ripple">Buka Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+
+                        <div class="project-card tilt-card" data-category="web">
+                            <div><div class="project-header-row"><span class="status-badge status-active">ONLINE</span><span>04</span></div>
+                                <h3 style="font-size:1.15rem;color:var(--text-main);">X TMI ONE</h3>
+                                <p style="font-size:.85rem;color:var(--text-sub);margin-top:8px;">Website kelas X TMI ONE yang menampilkan informasi kelas, anggota, dan galeri.</p>
+                            </div><a href="https://www.xtmione.web.id" target="_blank" rel="noopener noreferrer" class="btn-launch ripple">Buka Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                         </div>
                     </div>
                 </section>
