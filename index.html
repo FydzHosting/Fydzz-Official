@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#070a12">
-  
-  <!-- SEO PRIMARY TAGS -->
+  <meta name="theme-color" content="#0b0a08">
+
   <title>Fydz Official — Web Developer Pemula & Pembuat Web Serbaguna & Web Tools</title>
   <meta name="title" content="Fydz Official — Web Developer Pemula & Pembuat Web Serbaguna & Web Tools">
   <meta name="description" content="Portofolio resmi Fydz Official, web developer pemula berusia 16 tahun dan siswa kelas 10 SMK Teknik Mekanik Industri yang berfokus pada pembuatan web tools serbaguna, website store, dan aplikasi berbasis Web2APK di Indonesia.">
@@ -13,14 +12,12 @@
   <meta name="author" content="Fydz Official">
   <link rel="canonical" href="https://fydzz-official.my.id/">
 
-  <!-- OPEN GRAPH / SOCIAL MEDIA PREVIEW SEO -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://fydzz-official.my.id/">
   <meta property="og:title" content="Fydz Official — Web Developer Pemula & Pembuat Web Tools & Web2APK">
   <meta property="og:description" content="Situs portofolio resmi Fydz Official. Menampilkan berbagai proyek web tools serbaguna, website store, dan aplikasi Android hasil konversi Web2APK.">
   <meta property="og:image" content="https://files.catbox.moe/fn0ckj.png">
 
-  <!-- SCHEMA.ORG MARKUP FOR GOOGLE AI SEARCH / SGE -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -29,790 +26,594 @@
     "url": "https://fydzz-official.my.id/",
     "jobTitle": "Web Developer Pemula",
     "description": "Developer pemula berusia 16 tahun asal Indonesia yang berfokus pada pembuatan web tools serbaguna, website store, dan aplikasi Web2APK.",
-    "brand": {
-      "@type": "Brand",
-      "name": "Fydz Official"
-    },
-    "sameAs": [
-      "https://www.instagram.com/fydzxz",
-      "https://github.com/FydzHosting",
-      "https://www.tiktok.com/@rafid_bjp01"
-    ]
+    "brand": { "@type": "Brand", "name": "Fydz Official" },
+    "sameAs": ["https://www.instagram.com/fydzxz", "https://github.com/FydzHosting", "https://www.tiktok.com/@rafid_bjp01"]
   }
   </script>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
-
-    :root {
-      --bg: #070a12;
-      --surface: rgba(15, 23, 42, 0.7);
-      --surface-border: rgba(56, 189, 248, 0.15);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #00f2fe;
-      --accent-glow: rgba(0, 242, 254, 0.2);
-      --accent-grad: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
-      --radius: 18px;
-      --max: 1140px;
-    }
-
+    /* Satu warna: champagne (--g) di atas satu latar hitam hangat (--bg). Nuansa lain = transparansi keduanya. */
+    :root { --bg: #0b0a08; --bg2: #12100c; --g: 212 178 120; --gold: rgb(var(--g)); --ink: #f2e9d6; --mut: rgb(242 233 214 / .62);
+      --line: rgb(var(--g) / .18); --ease: cubic-bezier(.16, 1, .3, 1); --ease-io: cubic-bezier(.76, 0, .24, 1);
+      --serif: 'Fraunces', Georgia, 'Times New Roman', serif; --sans: 'Manrope', system-ui, sans-serif; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { min-height: 100%; background: var(--bg); -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
-    body {
-      min-height: 100vh; background: var(--bg); color: var(--text);
-      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      line-height: 1.6; overflow-x: hidden; position: relative;
-    }
-
-    body::before {
-      content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
-      background: 
-        radial-gradient(circle at 20% 15%, rgba(0, 242, 254, 0.07), transparent 45%),
-        radial-gradient(circle at 80% 75%, rgba(79, 172, 254, 0.07), transparent 45%);
-    }
-    body::after {
-      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-      background-image: 
-        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
-      background-size: 40px 40px;
-    }
-
+    html { background: var(--bg); overflow-x: hidden; -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; }
+    body { background: var(--bg); color: var(--ink); font: 400 1rem/1.75 var(--sans); overflow-x: clip; min-width: 320px; }
+    body:not(.ready) { height: 100vh; overflow: hidden; }
+    body::before { content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .045; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    body::after { content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient(70% 55% at 50% -12%, rgb(var(--g) / .11), transparent 70%); }
+    main, footer { position: relative; z-index: 1; }
     a { color: inherit; text-decoration: none; }
-    button { font: inherit; border: none; background: none; }
-    .wrap { width: min(var(--max), calc(100% - 48px)); margin: auto; }
+    button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    img { max-width: 100%; display: block; }
+    ::selection { background: var(--gold); color: var(--bg); }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 8px; }
+    .wrap { width: min(1160px, calc(100% - 40px)); margin-inline: auto; }
+    h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; letter-spacing: -.02em; overflow-wrap: break-word; }
+    h2 { font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: 1.05; }
+    em { font-style: italic; color: var(--gold); }
+    .crumb { display: block; margin-bottom: 18px; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
+    .note { color: var(--mut); margin-top: 20px; max-width: 52ch; font-size: 1.05rem; }
 
-    /* PRELOADER */
-    #preloader {
-      position: fixed; inset: 0; z-index: 9999;
-      background: var(--bg); display: flex; flex-direction: column;
-      align-items: center; justify-content: center; gap: 24px;
-      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.8s ease;
-    }
-    #preloader.fade-out { opacity: 0; visibility: hidden; }
-    .loader-brand {
-      font-size: 2rem; font-weight: 800; letter-spacing: 0.2em;
-      font-family: 'JetBrains Mono', monospace; color: var(--text);
-      text-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
-    }
-    .loader-brand span { color: var(--accent); }
-    .loader-progress-track {
-      width: 220px; height: 3px; background: rgba(255, 255, 255, 0.08);
-      border-radius: 6px; overflow: hidden; position: relative;
-    }
-    .loader-progress-bar {
-      position: absolute; top: 0; left: 0; bottom: 0; width: 0%;
-      background: var(--accent-grad); border-radius: 6px;
-      box-shadow: 0 0 12px var(--accent);
-      animation: loadProgress 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-    .loader-status {
-      font-size: 0.75rem; font-family: 'JetBrains Mono', monospace;
-      color: var(--muted); letter-spacing: 0.15em; text-transform: uppercase;
-    }
-    @keyframes loadProgress { 0% { width: 0%; } 60% { width: 80%; } 100% { width: 100%; } }
+    /* PRELOADER & TRANSISI HALAMAN */
+    #pre, .wipe { position: fixed; inset: 0; z-index: 400; background: var(--bg); display: grid; place-content: center; justify-items: center; gap: 22px; clip-path: inset(0); transition: clip-path 1.1s var(--ease-io), visibility 0s 1.1s; }
+    #pre.out { clip-path: inset(0 0 100% 0); visibility: hidden; }
+    .pl { display: flex; overflow: hidden; padding: 0 .1em .12em; }
+    .pl span { display: block; font: 500 clamp(4rem, 15vw, 8.5rem)/1 var(--serif); letter-spacing: -.03em; transform: translateY(110%); animation: up 1.1s var(--ease) forwards; animation-delay: calc(var(--k) * .09s); }
+    .pl span:last-child { color: var(--gold); font-style: italic; }
+    @keyframes up { to { transform: none; } }
+    .pl-bar { width: 180px; height: 1px; background: var(--line); position: relative; overflow: hidden; }
+    .pl-bar::after { content: ""; position: absolute; inset: 0; background: var(--gold); transform: scaleX(0); transform-origin: left; animation: fill 1.7s var(--ease-io) .2s forwards; }
+    @keyframes fill { to { transform: none; } }
+    .wipe { z-index: 320; pointer-events: none; clip-path: inset(100% 0 0 0); transition: none; visibility: visible; }
+    .wipe.in { clip-path: inset(0); transition: clip-path .75s var(--ease-io); }
+    .wipe.out { clip-path: inset(0 0 100% 0); transition: clip-path .8s var(--ease-io); }
+    .wipe b { font: italic 400 clamp(2.8rem, 11vw, 8rem)/1 var(--serif); color: var(--gold); opacity: 0; transform: translateY(30px); }
+    .wipe.in b { opacity: 1; transform: none; transition: opacity .6s .3s, transform .9s var(--ease) .3s; }
 
-    /* FLOATING AUDIO CONTROLLER */
-    .audio-control-btn {
-      position: fixed; bottom: 28px; right: 28px; z-index: 999;
-      background: rgba(15, 23, 42, 0.85); border: 1px solid var(--surface-border);
-      border-radius: 50px; padding: 10px 18px; display: flex; align-items: center; gap: 10px;
-      cursor: pointer; color: var(--text); font-family: 'JetBrains Mono', monospace;
-      font-size: 0.75rem; font-weight: 600; backdrop-filter: blur(12px);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5); transition: all 0.3s ease;
-    }
-    .audio-control-btn:hover {
-      border-color: var(--accent); box-shadow: 0 0 20px var(--accent-glow); transform: translateY(-3px);
-    }
-    .sound-bars { display: flex; align-items: flex-end; gap: 3px; height: 14px; }
-    .sound-bars span {
-      width: 3px; height: 100%; background: var(--accent); border-radius: 2px;
-      animation: soundWave 1.2s ease-in-out infinite alternate;
-    }
-    .sound-bars span:nth-child(2) { animation-delay: 0.2s; }
-    .sound-bars span:nth-child(3) { animation-delay: 0.4s; }
-    .audio-control-btn.paused .sound-bars span { animation: none; height: 4px; background: var(--muted); }
-    @keyframes soundWave { 0% { height: 4px; } 100% { height: 14px; } }
+    /* BAGIAN TETAP */
+    .prog { position: fixed; top: 0; left: 0; right: 0; height: 2px; background: var(--gold); transform-origin: left; transform: scaleX(0); z-index: 300; }
+    .brand { position: fixed; top: 20px; left: max(20px, calc((100vw - 1160px) / 2)); z-index: 90; font: 600 1.55rem/1 var(--serif); letter-spacing: -.02em; cursor: pointer; }
+    .brand i { color: var(--gold); }
+    .audio { position: fixed; top: 14px; right: max(16px, calc((100vw - 1160px) / 2)); z-index: 90; display: flex; align-items: center; gap: 10px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 99px; background: rgb(11 10 8 / .7); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); font-size: .78rem; font-weight: 600; transition: border-color .5s; }
+    .audio:hover { border-color: var(--gold); }
+    .bars { display: flex; align-items: center; gap: 3px; height: 16px; }
+    .bars i { width: 2px; height: 14px; border-radius: 2px; background: var(--gold); animation: wave 1.3s ease-in-out infinite alternate; }
+    .bars i:nth-child(2) { animation-delay: .25s; } .bars i:nth-child(3) { animation-delay: .5s; }
+    .audio.paused .bars i { animation: none; height: 3px; opacity: .5; }
+    @keyframes wave { from { height: 3px; } to { height: 15px; } }
+    .dock { position: fixed; left: 50%; bottom: 18px; z-index: 90; display: flex; padding: 5px; max-width: calc(100vw - 20px); border: 1px solid var(--line); border-radius: 99px; background: rgb(11 10 8 / .8); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); transform: translate(-50%, 160%); transition: transform 1.2s var(--ease) .4s; }
+    .ready .dock { transform: translate(-50%, 0); }
+    .dock a { position: relative; z-index: 1; padding: 11px 19px; border-radius: 99px; font-size: .84rem; font-weight: 600; color: var(--mut); white-space: nowrap; transition: color .5s; }
+    .dock a:hover { color: var(--ink); } .dock a.on { color: var(--bg); }
+    .ind { position: absolute; top: 5px; bottom: 5px; left: 0; width: 0; border-radius: 99px; background: var(--gold); transition: transform .8s var(--ease), width .8s var(--ease); }
 
-    /* TOPBAR */
-    .topbar {
-      height: 90px; display: flex; align-items: center; justify-content: space-between;
-      border-bottom: 1px solid var(--surface-border); position: relative; z-index: 50;
-      backdrop-filter: blur(12px);
-    }
-    .brand {
-      font-size: 1.25rem; font-weight: 800; letter-spacing: 0.1em;
-      font-family: 'JetBrains Mono', monospace; cursor: pointer; transition: 0.3s;
-    }
-    .brand span { color: var(--accent); }
-    .brand:hover { text-shadow: 0 0 15px rgba(0, 242, 254, 0.6); }
+    /* ANIMASI MASUK */
+    .rv { opacity: 0; }
+    .rv.in { opacity: 1; animation: rise 1.2s var(--ease) var(--dl, 0s) backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(34px); filter: blur(6px); } }
+    .w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .08em .16em; margin: 0 -.08em -.16em; }
+    .w > i { display: inline-block; font-style: inherit; transform: translateY(112%); transition: transform 1.2s var(--ease); transition-delay: calc(var(--k) * 70ms + var(--dl, 0s)); }
+    .split.in .w > i, .sp.in .w > i { transform: none; }
+    .w em, em .w > i { color: var(--gold); }
 
-    .header-right { display: flex; align-items: center; gap: 16px; }
-    .availability {
-      display: flex; align-items: center; gap: 10px; color: var(--muted);
-      font-size: 0.78rem; font-weight: 600; background: rgba(15, 23, 42, 0.6);
-      padding: 8px 16px; border-radius: 30px; border: 1px solid var(--surface-border);
-    }
-    .availability::before {
-      content: ""; width: 8px; height: 8px; border-radius: 50%; background: #10b981;
-      box-shadow: 0 0 12px #10b981; animation: pulseGlow 2s infinite;
-    }
-    @keyframes pulseGlow { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.2); } }
+    /* HALAMAN */
+    .view { display: none; position: relative; overflow-x: clip; padding: 124px 0 120px; }
+    .view.show { display: block; }
+    .ph { margin-bottom: 70px; max-width: 760px; }
+    .sec { margin-top: 140px; }
+    .sh { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 40px; }
+    .sh h3 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.1; } .sh p { color: var(--mut); max-width: 44ch; }
 
-    .menu-btn {
-      width: 46px; height: 46px; border: 1px solid var(--surface-border);
-      border-radius: 14px; background: var(--surface); color: var(--text);
-      display: grid; place-items: center; cursor: pointer; transition: 0.3s;
-    }
-    .menu-btn:hover { border-color: var(--accent); color: var(--accent); box-shadow: 0 0 15px var(--accent-glow); }
-    .menu-btn svg { width: 22px; height: 22px; }
+    /* KARTU & TOMBOL */
+    .card { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: rgb(var(--g) / .025); transition: border-color .5s, background .6s, transform .6s var(--ease); -webkit-tap-highlight-color: transparent; }
+    .card::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: 0; transition: opacity .6s; background: radial-gradient(300px circle at var(--x, 50%) var(--y, 50%), rgb(var(--g) / .12), transparent 70%); }
+    .card > * { position: relative; z-index: 1; }
+    .card:active { transform: scale(.985); } .card:active::before { opacity: 1; }
+    @media (hover: hover) { .card:hover { border-color: rgb(var(--g) / .5); transform: translateY(-3px); } .card:hover::before { opacity: 1; } }
+    .btn { position: relative; overflow: hidden; isolation: isolate; min-height: 54px; padding: 0 28px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-weight: 700; font-size: .95rem; background: var(--gold); color: var(--bg); border: 1px solid var(--gold); cursor: pointer; transition: color .5s var(--ease), transform .3s var(--ease); }
+    .btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--bg); transform: translateY(101%); transition: transform .6s var(--ease); }
+    .btn span { display: inline-block; transition: transform .5s var(--ease); } .btn:active { transform: scale(.96); }
+    @media (hover: hover) { .btn:hover { color: var(--gold); } .btn:hover::before { transform: none; } .btn:hover span { transform: translateX(4px); } }
+    .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); } .btn.ghost::before { background: var(--gold); }
+    @media (hover: hover) { .btn.ghost:hover { color: var(--bg); border-color: var(--gold); } }
+    .btn.dark { background: var(--bg); color: var(--gold); border-color: var(--bg); } .btn.dark::before { background: var(--gold); }
+    @media (hover: hover) { .btn.dark:hover { color: var(--bg); } }
 
-    .nav-panel {
-      display: none; position: absolute; right: 0; top: 85px; z-index: 100;
-      width: 240px; padding: 10px; background: rgba(11, 17, 32, 0.95);
-      border: 1px solid var(--surface-border); border-radius: 16px;
-      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8); backdrop-filter: blur(16px);
-    }
-    .nav-panel.open { display: grid; }
-    .nav-panel button {
-      color: var(--muted); padding: 12px 16px; text-align: left; border-radius: 10px;
-      cursor: pointer; font-weight: 600; font-size: 0.9rem; transition: 0.2s;
-    }
-    .nav-panel button:hover, .nav-panel button.active {
-      background: var(--accent-glow); color: var(--accent); border-left: 3px solid var(--accent);
-    }
+    /* BERANDA */
+    .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 72px; align-items: center; min-height: calc(100vh - 230px); } .hero > * { min-width: 0; }
+    h1 { font-size: clamp(2.6rem, 6.6vw, 5.8rem); line-height: 1.02; letter-spacing: -.03em; margin-bottom: 26px; }
+    .typing { display: flex; align-items: flex-start; gap: 8px; min-height: 58px; margin-bottom: 32px; color: var(--mut); font-size: 1.05rem; }
+    .typing b { color: var(--gold); } .typing #typingText { color: var(--ink); font-weight: 600; }
+    .caret { flex: none; width: 2px; height: 22px; margin-top: 5px; background: var(--gold); animation: blink 1s steps(1) infinite; } @keyframes blink { 50% { opacity: 0; } }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--mut); font-size: .88rem; }
+    .meta b { display: block; color: var(--ink); font: 600 1rem var(--sans); }
+    .stage { position: relative; justify-self: center; width: min(390px, 100%); padding: 14px; }
+    .frame { position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; background: linear-gradient(160deg, #1d1810, #0f0d09); }
+    .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: contrast(1.04) saturate(.92); transition: transform 1.6s var(--ease); }
+    @media (hover: hover) { .stage:hover .frame img { transform: scale(1.04); } }
+    .frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 50%, rgb(11 10 8 / .94)); }
+    .mono { display: none; position: absolute; inset: 0; place-items: center; font: italic 400 7rem/1 var(--serif); color: rgb(var(--g) / .55); } .nophoto .mono { display: grid; } .nophoto img { display: none; }
+    .cap { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 2; }
+    .cap b { display: block; font: 500 1.6rem/1.15 var(--serif); } .cap span { color: var(--gold); font-size: .84rem; font-weight: 600; }
+    .cn { position: absolute; inset: 0; pointer-events: none; --c: var(--gold); background:
+      linear-gradient(var(--c), var(--c)) 0 0 / 30px 1px no-repeat, linear-gradient(var(--c), var(--c)) 0 0 / 1px 30px no-repeat,
+      linear-gradient(var(--c), var(--c)) 100% 0 / 30px 1px no-repeat, linear-gradient(var(--c), var(--c)) 100% 0 / 1px 30px no-repeat,
+      linear-gradient(var(--c), var(--c)) 0 100% / 30px 1px no-repeat, linear-gradient(var(--c), var(--c)) 0 100% / 1px 30px no-repeat,
+      linear-gradient(var(--c), var(--c)) 100% 100% / 30px 1px no-repeat, linear-gradient(var(--c), var(--c)) 100% 100% / 1px 30px no-repeat;
+      opacity: 0; transform: scale(1.06); transition: opacity 1.4s var(--ease) .8s, transform 1.6s var(--ease) .8s; }
+    .ready .cn { opacity: 1; transform: none; }
+    .vt { position: absolute; right: -4px; top: 50%; transform: rotate(90deg) translate(50%, 0); transform-origin: right center; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--mut); white-space: nowrap; }
+    .wk { display: grid; grid-template-columns: 70px 1fr 1.4fr auto; gap: 30px; align-items: start; padding: 38px 0; border-top: 1px solid var(--line); transition: padding .6s var(--ease); } .wk:last-child { border-bottom: 1px solid var(--line); }
+    .wk .no { font: italic 400 1.4rem var(--serif); color: var(--gold); } .wk h3 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.12; } .wk p { color: var(--mut); }
+    .lk { color: var(--gold); font-weight: 700; font-size: .9rem; border-bottom: 1px solid currentColor; cursor: pointer; white-space: nowrap; }
+    @media (hover: hover) { .wk:hover { padding-left: 18px; } }
+    .pl2 { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 30px 0; border-top: 1px solid var(--line); cursor: pointer; transition: padding .6s var(--ease), color .5s; } .pl2:last-child { border-bottom: 1px solid var(--line); }
+    .pl2 h3 { font-size: clamp(1.8rem, 3.6vw, 3rem); line-height: 1.1; transition: color .5s; } .pl2 span { color: var(--mut); font-size: .9rem; text-align: right; }
+    @media (hover: hover) { .pl2:hover { padding-left: 18px; } .pl2:hover h3 { color: var(--gold); } }
+    .cta { margin-top: 140px; padding: clamp(32px, 6vw, 76px); border-radius: 30px; background: var(--gold); color: var(--bg); display: flex; justify-content: space-between; align-items: center; gap: 30px; flex-wrap: wrap; }
+    .cta h3 { font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.08; max-width: 15ch; } .cta h3 em { color: inherit; } .cta p { margin-top: 14px; max-width: 40ch; opacity: .78; }
 
-    /* HERO SECTION */
-    main { min-height: calc(100vh - 170px); }
-    .view { display: none; padding: 60px 0 80px; opacity: 0; transition: opacity 0.5s ease; }
-    .view.active { display: block; opacity: 1; }
-    
-    .hero {
-      min-height: 600px; display: grid; grid-template-columns: 1.2fr 0.8fr;
-      align-items: center; gap: 50px; position: relative;
-    }
-    .eyebrow {
-      color: var(--accent); font-size: 0.78rem; font-weight: 700;
-      letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 24px;
-      display: inline-flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace;
-      background: var(--accent-glow); padding: 6px 14px; border-radius: 30px;
-      border: 1px solid rgba(0, 242, 254, 0.3);
-    }
-    h1 {
-      font-size: clamp(2.8rem, 5.8vw, 5rem); line-height: 1.05; font-weight: 800;
-      letter-spacing: -0.04em; margin-bottom: 24px;
-    }
-    h1 span {
-      background: var(--accent-grad); -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent; display: inline-block;
-    }
-    
-    .typing-container {
-      font-family: 'JetBrains Mono', monospace; font-size: 1.05rem;
-      color: var(--muted); margin-bottom: 36px; min-height: 52px;
-      display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
-    }
-    .typing-prompt { color: var(--accent); font-weight: 700; }
-    .typing-text { color: var(--text); font-weight: 600; }
-    .typing-cursor {
-      display: inline-block; width: 8px; height: 20px; background-color: var(--accent);
-      animation: blink 0.8s infinite; box-shadow: 0 0 10px var(--accent);
-    }
-    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    /* TENTANG */
+    .ab { display: grid; grid-template-columns: .75fr 1.25fr; gap: 80px; } .ab > * { min-width: 0; }
+    .ab-l { position: sticky; top: 110px; align-self: start; padding: 28px; }
+    .ab-l h4 { font-size: 1.8rem; line-height: 1.1; } .ab-l > span { color: var(--gold); font-size: .85rem; font-weight: 600; }
+    .fx { margin-top: 22px; } .fx div { padding: 14px 0; border-top: 1px solid var(--line); } .fx small { display: block; color: var(--mut); font-size: .78rem; } .fx strong { font-weight: 600; font-size: .95rem; line-height: 1.4; display: block; }
+    .bio p { color: var(--mut); margin-bottom: 22px; max-width: 62ch; } .bio .lead { font: 400 clamp(1.5rem, 2.6vw, 2.15rem)/1.35 var(--serif); letter-spacing: -.01em; color: var(--ink); margin-bottom: 30px; } .bio strong { color: var(--ink); font-weight: 600; }
+    .lr { display: grid; grid-template-columns: 180px 1fr; gap: 26px; padding: 26px 0; border-top: 1px solid var(--line); } .lr:last-child { border-bottom: 1px solid var(--line); }
+    .lr h4 { font-size: 1.35rem; } .lr p { color: var(--mut); margin: 0; }
 
-    .actions { display: flex; gap: 16px; flex-wrap: wrap; }
-    .btn {
-      min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 12px;
-      padding: 0 28px; border-radius: 12px; background: var(--accent-grad); color: #070a12;
-      font-size: 0.9rem; font-weight: 700; cursor: pointer; transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 8px 25px rgba(0, 242, 254, 0.3);
-    }
-    .btn:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0, 242, 254, 0.5); }
-    .btn.secondary {
-      background: var(--surface); color: var(--text); border: 1px solid var(--surface-border);
-      box-shadow: none; backdrop-filter: blur(8px);
-    }
-    .btn.secondary:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-glow); }
+    /* PROYEK */
+    .pj-row { display: grid; grid-template-columns: 1.05fr .95fr; gap: 72px; align-items: center; padding: 76px 0; border-top: 1px solid var(--line); } .pj-row > * { min-width: 0; }
+    .pj-row:nth-child(even) .vis { order: 2; } @media (min-width: 861px) { .vis { position: sticky; top: 120px; align-self: start; } .pj-row { align-items: start; } }
+    .txt .tg { display: inline-block; font-size: .78rem; font-weight: 700; padding: 5px 14px; border: 1px solid var(--line); border-radius: 99px; color: var(--gold); margin-bottom: 18px; }
+    .txt h3 { font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.08; margin-bottom: 16px; } .txt > p { color: var(--mut); }
+    .txt h5 { margin: 26px 0 10px; font: 700 .76rem var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+    .how { list-style: none; counter-reset: s; display: grid; gap: 10px; } .how li { counter-increment: s; position: relative; padding-left: 40px; font-size: .95rem; }
+    .how li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--gold); color: var(--gold); display: grid; place-items: center; font-size: .75rem; font-weight: 700; }
+    .bl { list-style: none; display: grid; gap: 8px; } .bl li { position: relative; padding-left: 26px; font-size: .95rem; } .bl li::before { content: ""; position: absolute; left: 0; top: .85em; width: 13px; height: 1px; background: var(--gold); }
+    .nb { margin-top: 22px; padding: 14px 18px; border-left: 2px solid var(--gold); background: rgb(var(--g) / .05); color: var(--mut); font-size: .88rem; border-radius: 0 12px 12px 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; } .chips span { font-size: .78rem; font-weight: 600; padding: 6px 14px; border: 1px solid var(--line); border-radius: 99px; color: var(--mut); }
+    .txt .actions { margin-top: 28px; }
+    /* ilustrasi antarmuka */
+    .bf { border: 1px solid var(--line); border-radius: 16px; background: #0f0d0a; overflow: hidden; box-shadow: 0 40px 80px -34px #000, 0 0 0 1px rgb(var(--g) / .04); transition: transform .8s var(--ease), border-color .5s; }
+    @media (hover: hover) { .vis:hover .bf { transform: translateY(-6px); border-color: rgb(var(--g) / .5); } }
+    .bf-top { display: flex; align-items: center; gap: 7px; padding: 12px 14px; border-bottom: 1px solid var(--line); } .bf-top i { width: 9px; height: 9px; border-radius: 50%; background: rgb(var(--g) / .28); }
+    .bf-top span { margin-left: 10px; flex: 1; max-width: 270px; font-size: .72rem; color: var(--mut); padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mk { position: relative; aspect-ratio: 16 / 10.5; padding: 20px; display: flex; flex-direction: column; gap: 14px; overflow: hidden; }
+    .bar { display: block; height: 8px; border-radius: 99px; background: rgb(var(--g) / .16); } .bar.g { background: rgb(var(--g) / .7); }
+    .inp { display: flex; gap: 10px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 8px 8px 8px 14px; } .inp .bar { flex: 1; } .inp b { font: 700 .7rem var(--sans); background: var(--gold); color: var(--bg); padding: 8px 15px; border-radius: 9px; }
+    .code { display: grid; gap: 11px; padding: 6px 4px; } .code .bar { width: var(--w); margin-left: calc(var(--t) * 16px); opacity: 0; animation: ln 7s ease-in-out infinite; animation-delay: calc(var(--n) * .3s); }
+    @keyframes ln { 0% { opacity: 0; transform: translateX(-10px); } 10%, 82% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; } }
+    .res { display: flex; gap: 14px; border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+    .thumb { position: relative; flex: 0 0 40%; aspect-ratio: 16 / 10; border-radius: 10px; background: linear-gradient(135deg, rgb(var(--g) / .4), rgb(var(--g) / .08)); } .thumb::after { content: ""; position: absolute; left: 50%; top: 50%; margin: -9px 0 0 -6px; border: 9px solid transparent; border-left: 14px solid var(--bg); border-right: 0; }
+    .rm { flex: 1; display: grid; gap: 9px; align-content: center; } .pg { height: 6px; border-radius: 9px; background: var(--line); overflow: hidden; } .pg i { display: block; height: 100%; background: var(--gold); animation: pg 5s ease-in-out infinite; } @keyframes pg { 0% { width: 0; } 65%, 100% { width: 100%; } }
+    .fm { display: flex; gap: 8px; } .fm b { font: 700 .65rem var(--sans); padding: 5px 11px; border: 1px solid var(--line); border-radius: 99px; color: var(--gold); } .fm b:first-child { background: var(--gold); color: var(--bg); }
+    .chat { flex: 1; display: flex; flex-direction: column; gap: 12px; justify-content: flex-end; }
+    .bb { padding: 12px 14px; border-radius: 14px; display: grid; gap: 8px; animation: pop 8s ease-in-out infinite; } .u { align-self: flex-end; width: 52%; background: rgb(var(--g) / .8); border-radius: 14px 14px 4px 14px; } .u .bar { background: rgb(11 10 8 / .45); }
+    .a2 { align-self: flex-start; width: 74%; border: 1px solid var(--line); border-radius: 14px 14px 14px 4px; animation-delay: .9s; }
+    .dots { align-self: flex-start; display: flex; gap: 5px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 99px; animation: pop 8s ease-in-out infinite; animation-delay: 1.8s; } .dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); animation: bn 1s ease-in-out infinite; } .dots i:nth-child(2) { animation-delay: .15s; } .dots i:nth-child(3) { animation-delay: .3s; }
+    @keyframes pop { 0%, 3% { opacity: 0; transform: translateY(10px); } 9%, 88% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } } @keyframes bn { 50% { transform: translateY(-4px); opacity: .5; } }
+    .nav { display: flex; align-items: center; gap: 12px; } .nav .bar:first-child { width: 22%; } .nav .bar { width: 12%; }
+    .ban { height: 30%; border-radius: 12px; background: linear-gradient(120deg, rgb(var(--g) / .35), rgb(var(--g) / .06)); padding: 16px; display: grid; gap: 9px; align-content: end; }
+    .gal { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; } .gal i { border-radius: 9px; background: rgb(var(--g) / .12); animation: sh 4.5s ease-in-out infinite; animation-delay: calc(var(--n) * .35s); } @keyframes sh { 50% { background: rgb(var(--g) / .3); } }
 
-    /* ID CARD */
-    .profile-wrap {
-      justify-self: center; position: relative; width: 100%; max-width: 320px;
-      height: 500px; display: flex; flex-direction: column; align-items: center;
-      touch-action: none; user-select: none; -webkit-user-select: none; overflow: visible;
-    }
+    /* ilustrasi proyek tambahan */
+    .arr { align-self: center; color: var(--gold); font-size: 1.3rem; line-height: 1; animation: bn 1.6s ease-in-out infinite; }
+    .ok { display: flex; gap: 12px; align-items: center; border: 1px solid rgb(var(--g) / .45); border-radius: 12px; padding: 14px; animation: pop 8s ease-in-out infinite; animation-delay: .8s; } .ok .bar { flex: 1; }
+    .ck { position: relative; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--gold); } .ck::after { content: ""; position: absolute; left: 8px; top: 4px; width: 6px; height: 11px; border: solid var(--bg); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    .strike { position: relative; } .strike::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--gold); transform-origin: left; animation: sk 8s ease-in-out infinite; } @keyframes sk { 0%, 10% { transform: scaleX(0); } 22%, 90% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    .addr { display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 1px solid var(--line); border-radius: 12px; padding: 10px 10px 10px 14px; } .addr .bar { width: 55%; } .addr b { font: 700 .68rem var(--sans); background: var(--gold); color: var(--bg); padding: 7px 14px; border-radius: 9px; }
+    .mail { display: flex; gap: 12px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px; animation: pop 8s ease-in-out infinite; animation-delay: calc(var(--n) * .7s); } .mail i { flex: none; width: 28px; height: 28px; border-radius: 50%; background: rgb(var(--g) / .3); } .mail div { flex: 1; display: grid; gap: 7px; } .mail:first-of-type { border-color: rgb(var(--g) / .5); }
+    .pos { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; } .pos i { position: relative; border-radius: 9px; background: linear-gradient(160deg, rgb(var(--g) / .34), rgb(var(--g) / .07)); animation: sh 4.5s ease-in-out infinite; animation-delay: calc(var(--n) * .4s); } .pos i::after { content: ""; position: absolute; left: 50%; top: 50%; margin: -7px 0 0 -4px; border: 7px solid transparent; border-left: 11px solid rgb(11 10 8 / .7); border-right: 0; }
+    .sl { position: relative; height: 6px; border-radius: 9px; background: var(--line); margin: 8px 0; } .sl::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: var(--p); border-radius: 9px; background: rgb(var(--g) / .6); animation: slw 6s ease-in-out infinite; } .sl i { position: absolute; top: -5px; left: var(--p); margin-left: -8px; width: 16px; height: 16px; border-radius: 50%; background: var(--gold); animation: kn 6s ease-in-out infinite; }
+    @keyframes kn { 50% { left: calc(var(--p) + 20%); } } @keyframes slw { 50% { width: calc(var(--p) + 20%); } }
+    .gen { align-self: flex-start; font: 700 .72rem var(--sans); background: var(--gold); color: var(--bg); padding: 9px 20px; border-radius: 10px; } .out { flex: 1; border: 1px solid var(--line); border-radius: 12px; padding: 14px; background: rgb(var(--g) / .03); } .out .code { gap: 9px; }
+    article.pj-row:last-of-type { border-bottom: 1px solid var(--line); }
 
-    .lanyard-svg-wrap {
-      width: 100%; height: 140px; position: absolute; top: -85px; left: 0;
-      pointer-events: none; z-index: 10; overflow: visible;
-    }
-    .lanyard-svg { width: 100%; height: 100%; overflow: visible; }
+    /* TEKNOLOGI */
+    .tx { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; padding: 44px 0; border-top: 1px solid var(--line); } .tx:last-of-type { border-bottom: 1px solid var(--line); } .tx > * { min-width: 0; }
+    .tx .no { display: block; font: italic 400 1.2rem var(--serif); color: var(--gold); margin-bottom: 6px; } .tx h3 { font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.05; }
+    .tx h5 { margin: 18px 0 6px; font: 700 .74rem var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--gold); } .tx h5:first-child { margin-top: 0; } .tx p { color: var(--mut); }
+    .tx .chips { margin-top: 14px; } .tx .chips a { font-size: .78rem; font-weight: 600; padding: 6px 14px; border: 1px solid var(--line); border-radius: 99px; color: var(--ink); cursor: pointer; transition: background .4s, color .4s; }
+    @media (hover: hover) { .tx .chips a:hover { background: var(--gold); color: var(--bg); } }
+    .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 10px; }
+    .fl { position: relative; padding: 0 22px 0 0; } .fl::before { content: ""; position: absolute; top: 14px; left: 34px; right: 8px; height: 1px; background: linear-gradient(90deg, var(--gold), var(--line)); } .fl:last-child::before { display: none; }
+    .fl em { position: relative; z-index: 1; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--gold); color: var(--bg); font: 700 .8rem var(--sans); font-style: normal; margin-bottom: 18px; }
+    .fl h4 { font-size: 1.25rem; margin-bottom: 6px; } .fl p { color: var(--mut); font-size: .9rem; }
 
-    .hanging-card {
-      position: relative; z-index: 20; width: 280px; margin-top: 55px;
-      background: rgba(15, 23, 42, 0.75); border-radius: 22px; padding: 16px;
-      box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.8), 0 0 30px rgba(0, 242, 254, 0.15);
-      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-      cursor: grab; will-change: transform; transform-origin: top center;
-      color: var(--text); border: 1px solid var(--surface-border); transition: border-color 0.3s;
-    }
-    .hanging-card:hover { border-color: var(--accent); }
-    .hanging-card:active { cursor: grabbing; }
+    /* KONTAK */
+    .cg { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: start; } .cg > * { min-width: 0; }
+    .form { padding: 34px; border: 1px solid var(--line); border-radius: 26px; background: var(--bg2); display: grid; gap: 26px; }
+    .fld { position: relative; } .fld label, .lb { display: block; font-size: .82rem; color: var(--mut); margin-bottom: 6px; }
+    .fld input, .fld textarea { width: 100%; background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; color: var(--ink); font: inherit; font-size: 1rem; padding: 10px 0; outline: 0; resize: none; }
+    .fld input::placeholder, .fld textarea::placeholder { color: rgb(242 233 214 / .35); }
+    .fld::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .7s var(--ease); } .fld:focus-within::after { transform: none; }
+    .opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .opt { padding: 10px 18px; border: 1px solid var(--line); border-radius: 99px; font-size: .86rem; font-weight: 600; color: var(--mut); transition: background .4s, color .4s, border-color .4s, transform .3s var(--ease); } .opt:active { transform: scale(.95); } .opt.on { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+    @media (hover: hover) { .opt:hover { border-color: var(--gold); } }
+    .msg { min-height: 1.4em; margin-top: 10px; font-size: .85rem; color: var(--gold); }
+    .side { display: grid; gap: 28px; justify-items: center; text-align: center; } .side p { color: var(--mut); max-width: 36ch; }
+    .wa { position: relative; width: min(220px, 60vw); aspect-ratio: 1; border-radius: 50%; background: var(--gold); color: var(--bg); display: grid; place-items: center; text-align: center; font: 500 1.5rem/1.2 var(--serif); transition: transform .5s var(--ease); }
+    .wa::after { content: ""; position: absolute; inset: -14px; border: 1px solid var(--line); border-radius: 50%; animation: ring 3s ease-out infinite; } @keyframes ring { from { transform: scale(.9); opacity: 1; } to { transform: scale(1.25); opacity: 0; } }
+    .wa:active { transform: scale(.95); } @media (hover: hover) { .wa:hover { transform: scale(1.05); } }
+    .socs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .sc { min-height: 190px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; }
+    .sc b { font: 500 1.5rem/1.1 var(--serif); display: block; } .sc small { color: var(--gold); font-size: .85rem; font-weight: 600; } .sc p { color: var(--mut); font-size: .88rem; margin-top: 8px; }
+    .sc em { position: absolute; top: 20px; right: 22px; z-index: 1; font-style: normal; transition: transform .6s var(--ease); } @media (hover: hover) { .sc:hover em { transform: translate(4px, -4px); } }
+    .faq { max-width: 900px; }
+    .q { border-top: 1px solid var(--line); } .q:last-child { border-bottom: 1px solid var(--line); }
+    .q button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 24px 0; text-align: left; font: 500 clamp(1.2rem, 2.2vw, 1.6rem)/1.3 var(--serif); }
+    .q i { position: relative; flex: none; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%; transition: transform .8s var(--ease), background .5s; }
+    .q i::before, .q i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; margin: -.75px 0 0 -6px; background: var(--gold); transition: transform .8s var(--ease), background .5s; } .q i::after { transform: rotate(90deg); }
+    .q.open i { transform: rotate(180deg); background: var(--gold); } .q.open i::before, .q.open i::after { background: var(--bg); } .q.open i::after { transform: none; }
+    .a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .8s var(--ease); } .q.open .a { grid-template-rows: 1fr; } .a > div { overflow: hidden; } .a p { color: var(--mut); max-width: 64ch; padding-bottom: 26px; }
 
-    .card-clip-hole {
-      width: 36px; height: 9px; background: #070a12; border-radius: 4px;
-      margin: 0 auto 14px; box-shadow: inset 0 2px 4px rgba(0,0,0,0.8), 0 0 0 1px var(--surface-border);
-    }
+    footer { border-top: 1px solid var(--line); padding: 30px 0 110px; display: flex; justify-content: space-between; gap: 12px; color: var(--mut); font-size: .82rem; }
 
-    .id-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
-    .id-brand {
-      font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; color: var(--text);
-      display: flex; align-items: center; gap: 6px; font-family: 'JetBrains Mono', monospace;
+    @media (max-width: 1000px) { .socs { grid-template-columns: repeat(2, 1fr); } .flow { grid-template-columns: repeat(2, 1fr); row-gap: 34px; } .fl:nth-child(2)::before { display: none; } }
+    @media (max-width: 860px) {
+      .view { padding: 100px 0 90px; } .sec { margin-top: 96px; } .cta { margin-top: 96px; } .ph { margin-bottom: 48px; }
+      .hero { grid-template-columns: 1fr; gap: 52px; min-height: 0; } .ab, .cg, .tx { grid-template-columns: 1fr; gap: 36px; } .ab-l { position: static; }
+      .wk { grid-template-columns: 44px 1fr; gap: 12px 18px; } .wk p, .wk .lk { grid-column: 2; justify-self: start; }
+      .pj-row { grid-template-columns: 1fr; gap: 36px; padding: 54px 0; } .pj-row:nth-child(even) .vis { order: 0; }
+      .lr { grid-template-columns: 1fr; gap: 6px; } .stage { width: min(340px, 100%); } .vt { display: none; }
     }
-    .id-brand-dot { width: 7px; height: 7px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 8px var(--accent); }
-    .id-badge {
-      font-size: 0.55rem; font-weight: 700; letter-spacing: 0.1em; color: var(--accent);
-      background: var(--accent-glow); padding: 4px 10px; border-radius: 20px;
-      font-family: 'JetBrains Mono', monospace; border: 1px solid rgba(0, 242, 254, 0.3);
+    @media (max-width: 560px) {
+      .wrap { width: calc(100% - 32px); } .brand { left: 16px; font-size: 1.4rem; } .audio { right: 12px; padding: 10px 12px; } .audio span:last-child { display: none; }
+      .actions .btn { flex: 1 1 100%; } .socs, .flow { grid-template-columns: 1fr; } .fl::before { display: none; } .dock a { padding: 10px 11px; font-size: .72rem; }
+      .form { padding: 24px; } .typing { min-height: 62px; } footer { flex-direction: column; } .pl2 { flex-direction: column; gap: 4px; } .pl2 span { text-align: left; } .mk { padding: 14px; gap: 10px; }
     }
-
-    .card-photo {
-      height: 290px; width: 100%; border-radius: 14px; overflow: hidden;
-      background: #000; position: relative; border: 1px solid var(--surface-border);
-    }
-    .card-photo img {
-      display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%;
-      filter: grayscale(30%) contrast(1.1); transition: filter 0.4s ease, transform 0.4s ease;
-    }
-    .hanging-card:hover .card-photo img { filter: grayscale(0%) contrast(1); transform: scale(1.03); }
-
-    .card-footer-info { margin-top: 14px; display: flex; justify-content: space-between; align-items: flex-end; }
-    .card-role h4 { font-size: 0.95rem; font-weight: 800; color: var(--text); letter-spacing: -0.01em; }
-    .card-role span { font-size: 0.65rem; font-weight: 600; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
-    .card-barcode {
-      font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.18em;
-      color: var(--accent); font-weight: 700; opacity: 0.8;
-    }
-
-    .profile-caption {
-      margin-top: 24px; display: flex; justify-content: space-between; width: 100%; max-width: 280px;
-      color: var(--muted); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase;
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    /* SECTIONS */
-    .page-head {
-      display: flex; justify-content: space-between; align-items: flex-end; gap: 20px;
-      margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid var(--surface-border);
-    }
-    .page-head h2 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); font-weight: 800; letter-spacing: -0.03em; }
-    .page-note { max-width: 400px; color: var(--muted); font-size: 0.95rem; }
-    .kicker { color: var(--accent); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; font-family: 'JetBrains Mono', monospace; margin-bottom: 8px; }
-
-    .about-layout { display: grid; grid-template-columns: 1fr 0.75fr; gap: 24px; }
-    .panel {
-      background: var(--surface); border: 1px solid var(--surface-border);
-      border-radius: var(--radius); padding: 36px; backdrop-filter: blur(12px);
-    }
-    .panel p { color: var(--muted); font-size: 1rem; line-height: 1.8; }
-    .panel p + p { margin-top: 18px; }
-    .facts { display: grid; gap: 14px; }
-    .fact {
-      padding: 20px; border: 1px solid var(--surface-border); border-radius: 14px;
-      background: rgba(15, 23, 42, 0.4); backdrop-filter: blur(8px); transition: 0.3s;
-    }
-    .fact:hover { border-color: var(--accent-glow); transform: translateX(4px); }
-    .fact small { display: block; color: var(--accent); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; }
-    .fact strong { font-size: 1.05rem; font-weight: 700; color: var(--text); }
-
-    .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-    .project {
-      display: flex; flex-direction: column; justify-content: space-between; min-height: 240px;
-      padding: 30px; background: var(--surface); border: 1px solid var(--surface-border);
-      border-radius: var(--radius); transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-      backdrop-filter: blur(12px); position: relative; overflow: hidden;
-    }
-    .project::before {
-      content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 3px;
-      background: var(--accent-grad); opacity: 0; transition: opacity 0.3s;
-    }
-    .project:hover { border-color: var(--accent); transform: translateY(-6px); box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), 0 0 20px var(--accent-glow); }
-    .project:hover::before { opacity: 1; }
-    .project-type {
-      font-size: 0.65rem; font-weight: 700; letter-spacing: 0.15em; color: var(--accent);
-      background: var(--accent-glow); padding: 5px 10px; border-radius: 8px;
-      font-family: 'JetBrains Mono', monospace; width: max-content; border: 1px solid rgba(0, 242, 254, 0.3);
-    }
-    .project h3 { font-size: 1.35rem; font-weight: 700; margin: 18px 0 10px; }
-    .project p { font-size: 0.92rem; color: var(--muted); margin-bottom: 24px; }
-    .project-link { color: var(--accent); font-size: 0.88rem; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; transition: gap 0.2s; }
-    .project-link:hover { gap: 12px; }
-
-    .stack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .stack-item {
-      padding: 24px; background: var(--surface); border: 1px solid var(--surface-border);
-      border-radius: 16px; backdrop-filter: blur(12px); transition: 0.3s;
-    }
-    .stack-item:hover { border-color: var(--accent); transform: translateY(-4px); box-shadow: 0 10px 25px var(--accent-glow); }
-    .stack-item strong { display: block; font-size: 1rem; font-weight: 700; margin-bottom: 6px; color: var(--text); }
-    .stack-item span { font-size: 0.82rem; color: var(--muted); }
-
-    .contact-layout { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; }
-    .contact-main {
-      background: var(--accent-grad); color: #070a12; border-radius: var(--radius);
-      padding: 40px; box-shadow: 0 15px 35px var(--accent-glow);
-    }
-    .contact-main .kicker { color: #070a12; opacity: 0.8; }
-    .contact-main h3 { font-size: 2.4rem; line-height: 1.1; font-weight: 800; margin: 12px 0 18px; letter-spacing: -0.03em; }
-    .contact-main p { color: #0b1120; font-weight: 600; font-size: 1rem; margin-bottom: 32px; opacity: 0.9; }
-    .contact-main .btn { background: #070a12; color: var(--accent); box-shadow: 0 8px 20px rgba(0,0,0,0.3); }
-    .contact-main .btn:hover { background: #0b1120; color: #fff; }
-
-    .social-list { display: grid; gap: 12px; }
-    .social-link {
-      display: flex; align-items: center; justify-content: space-between; padding: 20px 24px;
-      background: var(--surface); border: 1px solid var(--surface-border); border-radius: 14px;
-      font-weight: 700; font-size: 0.95rem; transition: all 0.3s ease; backdrop-filter: blur(12px);
-    }
-    .social-link:hover { border-color: var(--accent); color: var(--accent); transform: translateX(6px); box-shadow: 0 0 20px var(--accent-glow); }
-
-    footer {
-      padding: 32px 0; border-top: 1px solid var(--surface-border);
-      display: flex; justify-content: space-between; color: var(--muted);
-      font-size: 0.8rem; font-family: 'JetBrains Mono', monospace;
-    }
-
-    @media (max-width: 900px) {
-      .hero { grid-template-columns: 1fr; gap: 60px; text-align: left; padding-top: 20px; }
-      .profile-wrap { height: 460px; }
-      .about-layout, .contact-layout, .project-grid { grid-template-columns: 1fr; }
-      .stack-grid { grid-template-columns: repeat(2, 1fr); }
-      .page-head { flex-direction: column; align-items: flex-start; }
-      footer { flex-direction: column; gap: 12px; }
-    }
-    @media (max-width: 480px) {
-      .stack-grid { grid-template-columns: 1fr; }
-      .actions, .btn { width: 100%; }
-      .audio-control-btn { bottom: 20px; right: 20px; }
-    }
+    @media (max-width: 360px) { .dock a { padding: 10px 8px; font-size: .68rem; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; transition-delay: 0s !important; animation-duration: .01ms !important; animation-delay: 0s !important; } }
   </style>
 </head>
 <body>
+  <audio id="bgAudio" loop preload="auto"><source src="https://files.catbox.moe/g7b9v3.mp3" type="audio/mpeg"></audio>
+  <div class="prog"></div>
+  <div id="pre"><div class="pl"><span style="--k:0">F</span><span style="--k:1">y</span><span style="--k:2">d</span><span style="--k:3">z</span></div><div class="pl-bar"></div></div>
+  <div class="wipe" id="wipe"><b id="wipeT"></b></div>
 
-  <!-- BACKGROUND AUDIO -->
-  <audio id="bgAudio" loop preload="auto">
-    <source src="https://files.catbox.moe/g7b9v3.mp3" type="audio/mpeg">
-  </audio>
+  <a class="brand" data-v="home">Fydz<i>.</i></a>
+  <button class="audio" id="audioBtn" title="Putar atau jeda musik"><span class="bars"><i></i><i></i><i></i></span><span id="audioTxt">Memutar</span></button>
+  <nav class="dock" aria-label="Navigasi"><span class="ind"></span>
+    <a href="#home" data-v="home">Beranda</a><a href="#about" data-v="about">Tentang</a><a href="#projects" data-v="projects">Proyek</a><a href="#stack" data-v="stack">Teknologi</a><a href="#contact" data-v="contact">Kontak</a>
+  </nav>
 
-  <!-- FLOATING AUDIO CONTROLLER -->
-  <button class="audio-control-btn" id="audioToggleBtn" title="Toggle Audio">
-    <div class="sound-bars">
-      <span></span><span></span><span></span>
-    </div>
-    <span id="audioStatusText">PLAYING</span>
-  </button>
-
-  <!-- ANIMASI PRELOADER -->
-  <div id="preloader">
-    <div class="loader-brand">FYDZ<span>.</span></div>
-    <div class="loader-progress-track">
-      <div class="loader-progress-bar"></div>
-    </div>
-    <div class="loader-status">Loading Portfolio...</div>
-  </div>
-
-  <!-- TOPBAR -->
-  <header class="wrap topbar">
-    <a class="brand" data-view="home">FYDZ<span>.</span></a>
-    <div class="header-right">
-      <div class="availability">Learning & Building</div>
-      <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
-    <nav class="nav-panel" id="navPanel">
-      <button class="active" data-view="home">Beranda</button>
-      <button data-view="about">Tentang Saya</button>
-      <button data-view="projects">Proyek</button>
-      <button data-view="stack">Teknologi</button>
-      <button data-view="contact">Kontak</button>
-    </nav>
-  </header>
-
-  <main class="wrap">
-    <!-- HOME SECTION -->
-    <section class="view active" id="home">
+  <main>
+    <!-- ============ BERANDA ============ -->
+    <section class="view show" id="home"><div class="wrap">
       <div class="hero">
         <div>
-          <div class="eyebrow">Web Developer Pemula · Indonesia</div>
-          <h1>Learning by <span>Building.</span></h1>
+          <span class="crumb rv">Portofolio · 2026</span>
+          <h1 class="sp"><span class="w"><i style="--k:0">Learning</i></span> <span class="w"><i style="--k:1">by</i></span> <span class="w"><i style="--k:2"><em>Building.</em></i></span></h1>
+          <div class="typing rv" style="--dl:.5s"><b>&gt;</b> <span id="typingText"></span><span class="caret"></span></div>
+          <div class="actions rv" style="--dl:.65s"><a class="btn" data-v="projects">Lihat proyek <span>→</span></a><a class="btn ghost" data-v="about">Tentang saya</a></div>
+          <div class="meta rv" style="--dl:.8s"><div><b>16 tahun</b>Web developer pemula</div><div><b>Kelas 10 SMK</b>Teknik Mekanik Industri</div><div><b>Indonesia</b>SMK GEMA BANGSA</div></div>
+        </div>
+        <div class="rv" style="--dl:.3s">
+          <div class="stage">
+            <div class="frame">
+              <img src="https://files.catbox.moe/k02x2u.jpg" alt="Foto Fydz Official" referrerpolicy="no-referrer" decoding="async" onerror="this.parentNode.classList.add('nophoto')">
+              <div class="mono">FO</div>
+              <div class="cap"><b>Fydz Official</b><span>Web Developer Pemula</span></div>
+            </div>
+            <i class="cn"></i><span class="vt">Fydz Official — 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sh"><h3 class="split">Yang saya kerjakan</h3><p class="rv">Tiga bidang yang sedang saya dalami lewat proyek nyata yang bisa dibuka dan dicoba siapa saja.</p></div>
+        <div>
+          <div class="wk rv"><span class="no">01</span><h3>Web tools serbaguna</h3><p>Web tools adalah alat yang langsung dipakai lewat browser tanpa perlu memasang aplikasi. Saya membuat tools yang menyelesaikan satu pekerjaan dengan jelas, seperti mengambil source code publik halaman web, memproses tautan media sosial, membuka tautan, membuat email sementara, atau mengakses layanan AI. Contohnya Fydz Scraper, FydzDL, LinkoraDL, Tempaill, Fydz AI, dan AM Generate.</p><a class="lk" data-v="projects">Lihat contoh</a></div>
+          <div class="wk rv"><span class="no">02</span><h3>Website store</h3><p>Website store adalah halaman etalase atau toko digital. Fokus saya ada pada tampilan yang rapi, alur yang mudah dipahami, dan kenyamanan dibuka dari ponsel, karena sebagian besar pengunjung datang dari layar kecil.</p><a class="lk" data-v="contact">Diskusi</a></div>
+          <div class="wk rv"><span class="no">03</span><h3>Aplikasi Web2APK</h3><p>Web2APK mengubah sebuah website menjadi aplikasi Android sederhana. Hasilnya bisa dipasang di ponsel dan dibuka dari layar utama seperti aplikasi biasa, tanpa harus menulis ulang kode dari awal.</p><a class="lk" data-v="stack">Pelajari</a></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sh"><h3 class="split">Proyek pilihan</h3><p class="rv">Ketuk salah satu untuk melihat penjelasan lengkap dan cara memakainya.</p></div>
+        <div>
+          <div class="pl2 rv" data-v="projects"><h3>Fydz Scraper</h3><span>Web tool · source code publik</span></div>
+          <div class="pl2 rv" data-v="projects"><h3>FydzDL · AllHub Downloader</h3><span>Web app · tautan media sosial</span></div>
+          <div class="pl2 rv" data-v="projects"><h3>LinkoraDL · Bypass</h3><span>Web tool · membuka tautan</span></div>
+          <div class="pl2 rv" data-v="projects"><h3>Tempaill · Email Sementara</h3><span>Web tool · email sekali pakai</span></div>
+          <div class="pl2 rv" data-v="projects"><h3>Fydz AI Platform</h3><span>AI suite · berbagai layanan AI</span></div>
+          <div class="pl2 rv" data-v="projects"><h3>Kirameki · Nonton Anime</h3><span>Streaming · anime online</span></div>
+          <div class="pl2 rv" data-v="projects"><h3>AM Generate</h3><span>Web tool · Alight Motion</span></div>
+          <div class="pl2 rv" data-v="projects"><h3>X TMI ONE</h3><span>Website kelas · informasi dan galeri</span></div>
+        </div>
+      </div>
+
+      <div class="cta rv"><div><h3>Punya ide atau pertanyaan? <em>Ayo ngobrol.</em></h3><p>Terbuka untuk bertukar pikiran dan berdiskusi seputar web development.</p></div><a class="btn dark" data-v="contact">Hubungi saya <span>→</span></a></div>
+    </div></section>
+
+    <!-- ============ TENTANG ============ -->
+    <section class="view" id="about"><div class="wrap">
+      <div class="ph"><span class="crumb rv">Tentang</span><h2 class="split">Kenalan lebih dekat dengan saya</h2><p class="note rv">Latar belakang, hobi ngoding, dan hal-hal yang sedang saya pelajari.</p></div>
+      <div class="ab">
+        <aside class="ab-l card rv">
+          <h4>Fydz Official</h4><span>Web Developer Pemula</span>
+          <div class="fx"><div><small>Usia &amp; status</small><strong>16 tahun · Pelajar SMK kelas 10</strong></div><div><small>Sekolah</small><strong>SMK GEMA BANGSA</strong></div><div><small>Jurusan</small><strong>Teknik Mekanik Industri</strong></div><div><small>Minat utama</small><strong>Web Tools, Web Store &amp; Web2APK</strong></div></div>
+        </aside>
+        <div class="bio">
+          <p class="lead rv">Halo, saya <em>Fydz Official</em>. Saya seorang web developer pemula berusia 16 tahun yang aktif membuat berbagai proyek eksperimen seperti web tools serbaguna, website store, hingga aplikasi Android sederhana menggunakan Web2APK.</p>
+          <p class="rv">Saat ini saya tercatat sebagai siswa kelas 10 dengan jurusan <strong>Teknik Mekanik Industri</strong> di <strong>SMK GEMA BANGSA</strong>. Di waktu luang, saya senang belajar membuat kode web secara otodidak dan merancang berbagai utilitas digital.</p>
+          <p class="rv">Jurusan di sekolah saya bukan bidang IT, jadi kemampuan web saya datang dari belajar sendiri: membaca, mencoba, lalu membangun proyek yang benar-benar bisa dibuka dan dipakai orang lain.</p>
+          <p class="rv">Proyek-proyek saya ditayangkan lewat Vercel, dan saya memakai GitHub (akun FydzHosting) untuk menyimpan kode. Dengan begitu, setiap hasil belajar bisa langsung dilihat dan dicoba.</p>
+        </div>
+      </div>
+      <div class="sec">
+        <div class="sh"><h3 class="split">Yang sedang saya pelajari</h3><p class="rv">Lima hal yang paling sering saya buka dan coba.</p></div>
+        <div>
+          <div class="lr rv"><h4>HTML, CSS &amp; JavaScript</h4><p>Dasar pembuatan website: menyusun halaman, mendesain tampilan yang responsif, dan membuat bagian yang interaktif.</p></div>
+          <div class="lr rv"><h4>REST API</h4><p>Cara sebuah website mengambil dan mengirim data ke layanan lain, penting untuk tools yang bergantung pada layanan luar.</p></div>
+          <div class="lr rv"><h4>Web2APK</h4><p>Mengubah website menjadi aplikasi Android sederhana supaya proyek web bisa dipasang di ponsel.</p></div>
+          <div class="lr rv"><h4>Git &amp; GitHub</h4><p>Menyimpan kode dan mencatat setiap perubahan, supaya proyek tetap rapi dan bisa dilacak.</p></div>
+          <div class="lr rv"><h4>Deploy di Vercel</h4><p>Menayangkan website ke internet sehingga bisa dibuka lewat tautan publik.</p></div>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- ============ PROYEK ============ -->
+    <section class="view" id="projects"><div class="wrap">
+      <div class="ph"><span class="crumb rv">Proyek</span><h2 class="split">Karya yang bisa langsung dicoba</h2><p class="note rv">Setiap proyek punya penjelasan, cara memakai, dan tautan langsung. Gambar antarmuka di bawah hanyalah ilustrasi, bukan tangkapan layar.</p></div>
+
+      <article class="pj-row">
+        <div class="vis rv"><div class="bf"><div class="bf-top"><i></i><i></i><i></i><span>fydz-scraper.vercel.app</span></div>
+          <div class="mk"><div class="inp"><span class="bar"></span><b>Ambil</b></div><div class="code">
+            <span class="bar g" style="--w:34%;--t:0;--n:0"></span><span class="bar" style="--w:58%;--t:1;--n:1"></span><span class="bar" style="--w:46%;--t:1;--n:2"></span><span class="bar g" style="--w:30%;--t:2;--n:3"></span><span class="bar" style="--w:64%;--t:2;--n:4"></span><span class="bar" style="--w:40%;--t:1;--n:5"></span><span class="bar g" style="--w:28%;--t:0;--n:6"></span></div></div></div></div>
+        <div class="txt rv">
+          <span class="tg">Web tool</span><h3>Fydz Scraper</h3>
+          <p>Tools berbasis web untuk mengeksplorasi dan mengambil source code publik halaman web. Cocok untuk belajar bagaimana sebuah halaman disusun, atau sekadar melihat struktur HTML sebuah situs.</p>
+          <h5>Cara memakai</h5><ol class="how"><li>Buka Fydz Scraper di browser.</li><li>Masukkan alamat halaman web yang ingin dilihat.</li><li>Jalankan proses pengambilan.</li><li>Baca atau salin source code publik yang tampil.</li></ol>
+          <h5>Fitur</h5><ul class="bl"><li>Mengambil source code publik halaman web</li><li>Dibuka langsung dari browser tanpa instalasi</li><li>Tampilan sederhana yang fokus pada satu tugas</li></ul>
+          <p class="nb">Gunakan hanya untuk konten publik, dan hormati ketentuan serta hak cipta situs yang kamu buka.</p>
+          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Vercel</span></div>
+          <div class="actions"><a class="btn" href="https://fydz-scraper.vercel.app" target="_blank" rel="noopener">Buka proyek <span>↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="pj-row">
+        <div class="vis rv"><div class="bf"><div class="bf-top"><i></i><i></i><i></i><span>fydzdl.vercel.app</span></div>
+          <div class="mk"><div class="inp"><span class="bar"></span><b>Proses</b></div><div class="res"><div class="thumb"></div><div class="rm"><span class="bar g" style="width:80%"></span><span class="bar" style="width:55%"></span><div class="pg"><i></i></div><div class="fm"><b>Video</b><b>Audio</b></div></div></div><span class="bar" style="width:46%"></span><span class="bar" style="width:30%"></span></div></div></div>
+        <div class="txt rv">
+          <span class="tg">Web app</span><h3>FydzDL · AllHub Downloader</h3>
+          <p>Website downloader praktis untuk memproses berbagai tautan media sosial. Cukup tempel tautan, lalu pilih hasil yang ingin disimpan, tanpa perlu memasang aplikasi tambahan.</p>
+          <h5>Cara memakai</h5><ol class="how"><li>Di aplikasi media sosial, salin tautan konten yang ingin disimpan.</li><li>Buka FydzDL dan tempel tautan ke kolom yang tersedia.</li><li>Tekan tombol proses dan tunggu hasilnya muncul.</li><li>Pilih hasil yang diinginkan, lalu simpan.</li></ol>
+          <h5>Fitur</h5><ul class="bl"><li>Memproses tautan dari berbagai platform media sosial</li><li>Alur singkat: tempel tautan, proses, simpan</li><li>Terhubung ke layanan luar lewat REST API</li></ul>
+          <p class="nb">Unduh konten milik sendiri atau yang memang diizinkan, dan hargai hak pembuat konten.</p>
+          <div class="chips"><span>REST API</span><span>JavaScript</span><span>Vercel</span></div>
+          <div class="actions"><a class="btn" href="https://fydzdl.vercel.app" target="_blank" rel="noopener">Buka proyek <span>↗</span></a></div>
+        </div>
+      </article>
+
+            <article class="pj-row">
+        <div class="vis rv"><div class="bf"><div class="bf-top"><i></i><i></i><i></i><span>linkoradl.web.id</span></div>
+          <div class="mk"><div class="inp"><span class="bar"></span><b>Bypass</b></div><span class="bar strike" style="width:74%"></span><span class="bar" style="width:52%"></span><div class="arr">↓</div><div class="ok"><i class="ck"></i><span class="bar g"></span></div></div></div></div>
+        <div class="txt rv">
+          <span class="tg">Web tool</span><h3>LinkoraDL · Bypass</h3>
+          <p>Website bypass untuk membuka tautan tanpa harus melewati halaman perantara yang berbelit. Tempel tautan, lalu tujuan akhirnya ditampilkan langsung.</p>
+          <h5>Cara memakai</h5><ol class="how"><li>Salin tautan yang ingin dibuka.</li><li>Buka LinkoraDL dan tempel tautan ke kolom yang tersedia.</li><li>Tekan tombol proses dan tunggu hasilnya.</li><li>Buka tautan tujuan yang ditampilkan.</li></ol>
+          <h5>Fitur</h5><ul class="bl"><li>Memproses tautan langsung dari browser tanpa instalasi</li><li>Alur singkat: tempel, proses, buka</li><li>Tampilan sederhana yang fokus pada satu tugas</li></ul>
+          <p class="nb">Gunakan dengan bijak dan hanya untuk tautan yang memang boleh kamu akses.</p>
+          <div class="chips"><span>JavaScript</span><span>REST API</span><span>Web</span></div>
+          <div class="actions"><a class="btn" href="https://linkoradl.web.id" target="_blank" rel="noopener">Buka proyek <span>↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="pj-row">
+        <div class="vis rv"><div class="bf"><div class="bf-top"><i></i><i></i><i></i><span>tempaill.vercel.app</span></div>
+          <div class="mk"><div class="addr"><span class="bar g"></span><b>Salin</b></div><div class="mail" style="--n:0"><i></i><div><span class="bar g" style="width:50%"></span><span class="bar" style="width:80%"></span></div></div><div class="mail" style="--n:1"><i></i><div><span class="bar g" style="width:40%"></span><span class="bar" style="width:68%"></span></div></div><div class="mail" style="--n:2"><i></i><div><span class="bar g" style="width:58%"></span><span class="bar" style="width:74%"></span></div></div></div></div></div>
+        <div class="txt rv">
+          <span class="tg">Web tool</span><h3>Tempaill · Email Sementara</h3>
+          <p>Website email sementara yang memberi kamu alamat email sekali pakai. Cocok untuk mendaftar atau menerima kode verifikasi tanpa memakai email pribadi.</p>
+          <h5>Cara memakai</h5><ol class="how"><li>Buka Tempaill, alamat email sementara akan tersedia.</li><li>Salin alamat tersebut dan pakai di situs yang meminta email.</li><li>Kembali ke Tempaill dan tunggu pesan masuk di kotak masuk.</li><li>Buka pesan untuk membaca kode atau tautan verifikasi.</li></ol>
+          <h5>Fitur</h5><ul class="bl"><li>Alamat email sementara yang siap dipakai</li><li>Kotak masuk yang menampilkan pesan yang datang</li><li>Berjalan di browser, nyaman dibuka dari ponsel</li></ul>
+          <p class="nb">Email sementara tidak cocok untuk akun penting, karena pesan bisa hilang dan alamatnya bersifat sementara.</p>
+          <div class="chips"><span>REST API</span><span>JavaScript</span><span>Vercel</span></div>
+          <div class="actions"><a class="btn" href="https://tempaill.vercel.app" target="_blank" rel="noopener">Buka proyek <span>↗</span></a></div>
+        </div>
+      </article>
+
+<article class="pj-row">
+        <div class="vis rv"><div class="bf"><div class="bf-top"><i></i><i></i><i></i><span>fydzai.vercel.app</span></div>
+          <div class="mk"><div class="chat"><div class="bb u"><span class="bar"></span><span class="bar" style="width:60%"></span></div><div class="bb a2"><span class="bar g" style="width:90%"></span><span class="bar" style="width:100%"></span><span class="bar" style="width:70%"></span></div><div class="dots"><i></i><i></i><i></i></div></div><div class="inp"><span class="bar"></span><b>Kirim</b></div></div></div></div>
+        <div class="txt rv">
+          <span class="tg">AI suite</span><h3>Fydz AI Platform</h3>
+          <p>Antarmuka web interaktif yang menghubungkan akses ke berbagai model layanan AI. Satu tempat untuk mencoba beberapa layanan tanpa berpindah-pindah situs.</p>
+          <h5>Cara memakai</h5><ol class="how"><li>Buka Fydz AI di browser.</li><li>Pilih layanan atau model AI yang ingin dipakai.</li><li>Ketik pertanyaan atau perintah, lalu kirim.</li><li>Baca jawabannya dan lanjutkan percakapan bila perlu.</li></ol>
+          <h5>Fitur</h5><ul class="bl"><li>Antarmuka percakapan yang interaktif</li><li>Terhubung ke beberapa model layanan AI</li><li>Responsif dan nyaman dipakai dari ponsel</li></ul>
+          <p class="nb">Jawaban AI bisa keliru. Periksa kembali informasi penting sebelum dipakai.</p>
+          <div class="chips"><span>REST API</span><span>JavaScript</span><span>CSS3</span><span>Vercel</span></div>
+          <div class="actions"><a class="btn" href="https://fydzai.vercel.app" target="_blank" rel="noopener">Buka proyek <span>↗</span></a></div>
+        </div>
+      </article>
+
+            <article class="pj-row">
+        <div class="vis rv"><div class="bf"><div class="bf-top"><i></i><i></i><i></i><span>kirameki-topaz.vercel.app</span></div>
+          <div class="mk"><div class="nav"><span class="bar g"></span><span class="bar"></span><span class="bar"></span></div><div class="inp"><span class="bar"></span><b>Cari</b></div><div class="pos"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i></div></div></div></div>
+        <div class="txt rv">
+          <span class="tg">Streaming</span><h3>Kirameki · Nonton Anime</h3>
+          <p>Website untuk menonton anime secara online lewat browser, dengan tampilan yang nyaman dibuka dari ponsel maupun laptop.</p>
+          <h5>Cara memakai</h5><ol class="how"><li>Buka Kirameki di browser.</li><li>Cari judul anime atau pilih dari daftar yang tersedia.</li><li>Pilih episode yang ingin ditonton.</li><li>Putar episodenya dan nikmati.</li></ol>
+          <h5>Fitur</h5><ul class="bl"><li>Menonton anime langsung dari browser</li><li>Daftar judul dan episode yang mudah dijelajahi</li><li>Tampilan responsif untuk layar kecil maupun besar</li></ul>
+          <p class="nb">Bila tersedia, dukung para kreator dengan menonton lewat layanan resmi.</p>
+          <div class="chips"><span>REST API</span><span>JavaScript</span><span>CSS3</span><span>Vercel</span></div>
+          <div class="actions"><a class="btn" href="https://kirameki-topaz.vercel.app" target="_blank" rel="noopener">Buka proyek <span>↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="pj-row">
+        <div class="vis rv"><div class="bf"><div class="bf-top"><i></i><i></i><i></i><span>fydzam.vercel.app</span></div>
+          <div class="mk"><div class="sl" style="--p:36%"><i></i></div><div class="sl" style="--p:62%"><i></i></div><div class="sl" style="--p:48%"><i></i></div><span class="gen">Generate</span><div class="out"><div class="code"><span class="bar g" style="--w:40%;--t:0;--n:0"></span><span class="bar" style="--w:66%;--t:1;--n:1"></span><span class="bar" style="--w:52%;--t:1;--n:2"></span></div></div></div></div></div>
+        <div class="txt rv">
+          <span class="tg">Web tool</span><h3>AM Generate</h3>
+          <p>Website generate untuk kebutuhan Alight Motion (AM), dibuat supaya proses yang biasanya manual bisa dikerjakan lebih cepat lewat browser.</p>
+          <h5>Cara memakai</h5><ol class="how"><li>Buka AM Generate di browser.</li><li>Isi atau pilih pengaturan yang diperlukan.</li><li>Tekan tombol generate dan tunggu hasilnya.</li><li>Salin atau gunakan hasilnya di Alight Motion.</li></ol>
+          <h5>Fitur</h5><ul class="bl"><li>Proses generate langsung di browser</li><li>Alur sederhana dari pengaturan sampai hasil</li><li>Bisa dibuka dari ponsel maupun laptop</li></ul>
           
-          <!-- TYPING ANIMATION DENGAN FAKTA REALISTIS -->
-          <div class="typing-container">
-            <span class="typing-prompt">></span> <span class="typing-text" id="typingText"></span><span class="typing-cursor"></span>
-          </div>
+          <div class="chips"><span>JavaScript</span><span>Vercel</span></div>
+          <div class="actions"><a class="btn" href="https://fydzam.vercel.app" target="_blank" rel="noopener">Buka proyek <span>↗</span></a></div>
+        </div>
+      </article>
 
-          <div class="actions">
-            <button class="btn" data-go="projects">Lihat Proyek ↗</button>
-            <button class="btn secondary" data-go="about">Tentang Saya</button>
-          </div>
+<article class="pj-row">
+        <div class="vis rv"><div class="bf"><div class="bf-top"><i></i><i></i><i></i><span>xtmione.web.id</span></div>
+          <div class="mk"><div class="nav"><span class="bar g"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div><div class="ban"><span class="bar g" style="width:50%"></span><span class="bar" style="width:32%"></span></div><div class="gal"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i></div></div></div></div>
+        <div class="txt rv">
+          <span class="tg">Website kelas</span><h3>X TMI ONE</h3>
+          <p>Website informasi resmi dan galeri dokumentasi kegiatan kelas Teknik Mekanik Industri. Menjadi tempat berkumpulnya informasi dan kenangan kegiatan kelas.</p>
+          <h5>Cara memakai</h5><ol class="how"><li>Buka situs X TMI ONE di browser.</li><li>Jelajahi bagian informasi kelas.</li><li>Lihat galeri untuk dokumentasi kegiatan kelas.</li></ol>
+          <h5>Fitur</h5><ul class="bl"><li>Informasi resmi kelas dalam satu situs</li><li>Galeri dokumentasi kegiatan</li><li>Tampilan rapi yang mudah dibuka teman sekelas</li></ul>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>Galeri</span></div>
+          <div class="actions"><a class="btn" href="https://www.xtmione.web.id" target="_blank" rel="noopener">Buka proyek <span>↗</span></a></div>
         </div>
+      </article>
+    </div></section>
 
-        <!-- ID CARD -->
-        <div class="profile-wrap" id="profileWrap">
-          <div class="lanyard-svg-wrap">
-            <svg class="lanyard-svg" viewBox="0 0 300 140" preserveAspectRatio="none">
-              <path id="lanyardPath" d="M 80 -20 Q 130 60 150 110" fill="none" stroke="#00f2fe" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
-              <path id="lanyardPathInner" d="M 220 -20 Q 170 60 150 110" fill="none" stroke="#4facfe" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
-              <g id="lanyardClip" transform="translate(138, 98)">
-                <rect x="0" y="0" width="24" height="16" rx="4" fill="#0f172a" stroke="#00f2fe" stroke-width="1.5"/>
-                <circle cx="12" cy="8" r="3" fill="#00f2fe"/>
-              </g>
-            </svg>
-          </div>
+    <!-- ============ TEKNOLOGI ============ -->
+    <section class="view" id="stack"><div class="wrap">
+      <div class="ph"><span class="crumb rv">Teknologi</span><h2 class="split">Alat yang saya pakai</h2><p class="note rv">Apa itu masing-masing teknologi, dan perannya dalam proyek-proyek saya.</p></div>
+      <div>
+        <div class="tx rv"><div><span class="no">01</span><h3>HTML5 &amp; CSS3</h3></div><div><h5>Apa itu</h5><p>HTML menyusun isi dan struktur halaman web, sedangkan CSS mengatur tampilannya: warna, tata letak, dan animasi.</p><h5>Peran di proyek saya</h5><p>Dipakai di semua proyek, termasuk portofolio ini, untuk tampilan yang rapi dan responsif di ponsel maupun laptop.</p></div></div>
+        <div class="tx rv"><div><span class="no">02</span><h3>JavaScript</h3></div><div><h5>Apa itu</h5><p>Bahasa pemrograman yang membuat halaman web interaktif: bereaksi pada klik, sentuhan, dan input pengguna.</p><h5>Peran di proyek saya</h5><p>Menerima input seperti tautan atau pertanyaan, memprosesnya, lalu menampilkan hasil tanpa memuat ulang halaman.</p><div class="chips"><a data-v="projects">Fydz Scraper</a><a data-v="projects">FydzDL</a><a data-v="projects">Fydz AI</a></div></div></div>
+        <div class="tx rv"><div><span class="no">03</span><h3>REST API</h3></div><div><h5>Apa itu</h5><p>Cara sebuah aplikasi berkomunikasi dengan layanan lain lewat permintaan data melalui internet.</p><h5>Peran di proyek saya</h5><p>Menghubungkan proyek dengan layanan luar sehingga data yang dibutuhkan bisa diambil dan ditampilkan.</p><div class="chips"><a data-v="projects">FydzDL</a><a data-v="projects">LinkoraDL</a><a data-v="projects">Tempaill</a><a data-v="projects">Kirameki</a><a data-v="projects">Fydz AI</a></div></div></div>
+        <div class="tx rv"><div><span class="no">04</span><h3>Web2APK</h3></div><div><h5>Apa itu</h5><p>Cara mengubah sebuah website menjadi aplikasi Android sederhana (file APK).</p><h5>Peran di proyek saya</h5><p>Membuat proyek web bisa dipasang dan dibuka dari layar utama ponsel seperti aplikasi biasa, tanpa menulis ulang kode.</p></div></div>
+        <div class="tx rv"><div><span class="no">05</span><h3>Git &amp; GitHub</h3></div><div><h5>Apa itu</h5><p>Git mencatat setiap perubahan pada kode, dan GitHub menyimpannya secara online.</p><h5>Peran di proyek saya</h5><p>Menjaga kode tetap rapi, bisa dilacak, dan menjadi sumber untuk proses penayangan. Akun saya: FydzHosting.</p></div></div>
+        <div class="tx rv"><div><span class="no">06</span><h3>Vercel</h3></div><div><h5>Apa itu</h5><p>Layanan hosting yang menayangkan website ke internet lewat tautan publik.</p><h5>Peran di proyek saya</h5><p>Tempat Fydz Scraper, FydzDL, Tempaill, Fydz AI, Kirameki, dan AM Generate tayang, sehingga bisa dibuka siapa saja lewat alamat vercel.app.</p></div></div>
+      </div>
+      <div class="sec">
+        <div class="sh"><h3 class="split">Dari kode sampai tayang</h3><p class="rv">Alur umum yang saya ikuti untuk membawa sebuah proyek dari komputer ke pengguna.</p></div>
+        <div class="flow">
+          <div class="fl rv"><em>1</em><h4>Tulis kode</h4><p>Membangun halaman dengan HTML, CSS, dan JavaScript.</p></div>
+          <div class="fl rv" style="--dl:.1s"><em>2</em><h4>Simpan di GitHub</h4><p>Kode dan riwayat perubahannya tersimpan rapi.</p></div>
+          <div class="fl rv" style="--dl:.2s"><em>3</em><h4>Tayang di Vercel</h4><p>Website bisa dibuka lewat tautan publik.</p></div>
+          <div class="fl rv" style="--dl:.3s"><em>4</em><h4>Jadi aplikasi</h4><p>Opsional: dikonversi ke APK lewat Web2APK.</p></div>
+        </div>
+      </div>
+    </div></section>
 
-          <div class="hanging-card" id="hangingCard">
-            <div class="card-clip-hole"></div>
-            <div class="id-card-header">
-              <span class="id-brand"><span class="id-brand-dot"></span>FYDZ OFFICIAL</span>
-              <span class="id-badge">SMK 10</span>
-            </div>
-            <div class="card-photo">
-              <img src="https://res.cloudinary.com/zqq3lfgt/image/upload/v1793359065/IMG_20261016_112105.png" alt="Fydz Official Photo">
-            </div>
-            <div class="card-footer-info">
-              <div class="card-role">
-                <h4>WEB LEARNER</h4>
-                <span>INDONESIA</span>
-              </div>
-              <div class="card-barcode">#FYDZ-2026</div>
-            </div>
-          </div>
-
-          <div class="profile-caption">
-            <span>DRAG CARD</span>
-            <span>PORTFOLIO</span>
-          </div>
+    <!-- ============ KONTAK ============ -->
+    <section class="view" id="contact"><div class="wrap">
+      <div class="ph"><span class="crumb rv">Kontak</span><h2 class="split">Ingin bertanya atau berdiskusi?</h2><p class="note rv">Silakan hubungi saya langsung lewat WhatsApp. Terbuka untuk bertukar pikiran seputar dunia web development.</p></div>
+      <div class="cg">
+        <div class="form rv">
+          <div class="fld"><label for="fn">Nama kamu</label><input id="fn" type="text" autocomplete="name" placeholder="Misalnya: Rafi"></div>
+          <div><span class="lb">Topik</span><div class="opts"><button class="opt on" type="button">Tanya-tanya</button><button class="opt" type="button">Diskusi proyek</button><button class="opt" type="button">Kolaborasi</button><button class="opt" type="button">Lainnya</button></div></div>
+          <div class="fld"><label for="fm">Pesan</label><textarea id="fm" rows="4" placeholder="Tulis pesanmu di sini"></textarea></div>
+          <div><button class="btn" id="send" type="button">Kirim lewat WhatsApp <span>→</span></button><p class="msg" id="fmsg" role="status"></p></div>
+        </div>
+        <div class="side rv" style="--dl:.15s">
+          <a class="wa" href="https://wa.me/6283120264665" target="_blank" rel="noopener">Chat via<br><em style="color:inherit">WhatsApp</em></a>
+          <p>Formulir di samping akan membuka WhatsApp dengan pesan yang sudah terisi. Kamu juga bisa menekan tombol bulat ini untuk langsung memulai obrolan.</p>
         </div>
       </div>
-    </section>
-
-    <!-- ABOUT SECTION (OPTIMIZED UNTUK AI SEARCH & GOOGLE INDEXING) -->
-    <section class="view" id="about">
-      <div class="page-head">
-        <div>
-          <div class="kicker">Profile</div>
-          <h2>Tentang Saya</h2>
-        </div>
-        <p class="page-note">Kenalan lebih dekat dengan latar belakang dan hobi ngoding saya.</p>
-      </div>
-      <div class="about-layout">
-        <div class="panel">
-          <p>Halo, saya <strong>Fydz Official</strong>. Saya seorang web developer pemula berusia 16 tahun yang aktif membuat berbagai proyek eksperimen seperti <strong>web tools serbaguna</strong>, website store, hingga aplikasi Android sederhana menggunakan Web2APK.</p>
-          <p>Saat ini saya tercatat sebagai siswa kelas 10 dengan jurusan <strong>Teknik Mekanik Industri</strong> di <strong>SMK GEMA BANGSA</strong>. Di waktu luang, saya senang belajar membuat kode web secara otodidak dan merancang berbagai utilitas digital.</p>
-        </div>
-        <div class="facts">
-          <div class="fact"><small>Nama</small><strong>Fydz Official</strong></div>
-          <div class="fact"><small>Usia & Status</small><strong>16 Tahun · Pelajar SMK Kelas 10</strong></div>
-          <div class="fact"><small>Jurusan Sekolah</small><strong>Teknik Mekanik Industri (SMK GEMA BANGSA)</strong></div>
-          <div class="fact"><small>Minat Utama</small><strong>Web Tools, Web Store & Web2APK</strong></div>
+      <div class="sec">
+        <div class="sh"><h3 class="split">Temukan saya di</h3><p class="rv">Ikuti perkembangan proyek dan aktivitas saya di platform berikut.</p></div>
+        <div class="socs">
+          <a class="card sc rv" href="https://www.instagram.com/fydzxz" target="_blank" rel="noopener"><em>↗</em><div><b>Instagram</b><small>@fydzxz</small></div><p>Aktivitas dan update harian.</p></a>
+          <a class="card sc rv" style="--dl:.08s" href="https://t.me/FydzSpyder" target="_blank" rel="noopener"><em>↗</em><div><b>Telegram</b><small>@FydzSpyder</small></div><p>Obrolan dan diskusi langsung.</p></a>
+          <a class="card sc rv" style="--dl:.16s" href="https://www.tiktok.com/@rafid_bjp01" target="_blank" rel="noopener"><em>↗</em><div><b>TikTok</b><small>@rafid_bjp01</small></div><p>Konten video singkat.</p></a>
+          <a class="card sc rv" style="--dl:.24s" href="https://github.com/FydzHosting" target="_blank" rel="noopener"><em>↗</em><div><b>GitHub</b><small>FydzHosting</small></div><p>Kode dan repository proyek.</p></a>
         </div>
       </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section class="view" id="projects">
-      <div class="page-head">
-        <div>
-          <div class="kicker">Portfolio</div>
-          <h2>Proyek Pilihan</h2>
-        </div>
-        <p class="page-note">Kumpulan web tools, store, dan aplikasi hasil eksperimen saya.</p>
+      <div class="sec faq">
+        <div class="sh"><h3 class="split">Pertanyaan umum</h3></div>
+        <div class="q rv"><button aria-expanded="false">Apa itu web tools?<i></i></button><div class="a"><div><p>Web tools adalah alat yang dipakai langsung lewat browser tanpa memasang aplikasi, misalnya untuk mengambil source code publik, memproses tautan, atau mengakses layanan AI.</p></div></div></div>
+        <div class="q rv"><button aria-expanded="false">Apa itu Web2APK?<i></i></button><div class="a"><div><p>Web2APK adalah cara mengubah sebuah website menjadi aplikasi Android sederhana, sehingga bisa dipasang dan dibuka seperti aplikasi biasa di ponsel.</p></div></div></div>
+        <div class="q rv"><button aria-expanded="false">Bagaimana cara memakai proyek di situs ini?<i></i></button><div class="a"><div><p>Buka halaman Proyek. Setiap proyek punya panduan langkah singkat dan tombol Buka proyek yang membukanya di tab baru.</p></div></div></div>
+        <div class="q rv"><button aria-expanded="false">Bagaimana cara menghubungi Fydz?<i></i></button><div class="a"><div><p>Cara tercepat adalah WhatsApp lewat formulir atau tombol di halaman ini. Kamu juga bisa menghubungi lewat Instagram, Telegram, atau TikTok.</p></div></div></div>
       </div>
-      <div class="project-grid">
-        <article class="project">
-          <div>
-            <span class="project-type">WEB TOOL</span>
-            <h3>Fydz Scraper</h3>
-            <p>Tools berbasis web untuk mengeksplorasi dan mengambil source code publik halaman web.</p>
-          </div>
-          <a class="project-link" href="https://fydz-scraper.vercel.app" target="_blank">Kunjungi Proyek ↗</a>
-        </article>
-        <article class="project">
-          <div>
-            <span class="project-type">WEB APP</span>
-            <h3>FydzDL · AllHub Downloader</h3>
-            <p>Website downloader praktis untuk memproses berbagai tautan media sosial.</p>
-          </div>
-          <a class="project-link" href="https://fydzdl.vercel.app" target="_blank">Kunjungi Proyek ↗</a>
-        </article>
-        <article class="project">
-          <div>
-            <span class="project-type">AI SUITE</span>
-            <h3>Fydz AI Platform</h3>
-            <p>Antarmuka web interaktif yang menghubungkan akses ke berbagai model layanan AI.</p>
-          </div>
-          <a class="project-link" href="https://fydzai.vercel.app" target="_blank">Kunjungi Proyek ↗</a>
-        </article>
-        <article class="project">
-          <div>
-            <span class="project-type">CLASS WEBSITE</span>
-            <h3>X TMI ONE</h3>
-            <p>Website informasi resmi dan galeri dokumentasi kegiatan kelas Teknik Mekanik Industri.</p>
-          </div>
-          <a class="project-link" href="https://www.xtmione.web.id" target="_blank">Kunjungi Proyek ↗</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- TECH STACK -->
-    <section class="view" id="stack">
-      <div class="page-head">
-        <div>
-          <div class="kicker">Toolkit</div>
-          <h2>Teknologi</h2>
-        </div>
-        <p class="page-note">Teknologi dan tools yang sedang saya pelajari dan gunakan sehari-hari.</p>
-      </div>
-      <div class="stack-grid">
-        <div class="stack-item"><strong>HTML5 & CSS3</strong><span>Struktur & Desain Tampilan Web</span></div>
-        <div class="stack-item"><strong>JavaScript</strong><span>Logika & Interaksi Website</span></div>
-        <div class="stack-item"><strong>Web2APK</strong><span>Konversi Website ke Aplikasi Android</span></div>
-        <div class="stack-item"><strong>REST API</strong><span>Integrasi Layanan & Tools Luar</span></div>
-        <div class="stack-item"><strong>Git & GitHub</strong><span>Penyimpanan Kode & Repository</span></div>
-        <div class="stack-item"><strong>Vercel</strong><span>Deployment & Hosting Website</span></div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="view" id="contact">
-      <div class="page-head">
-        <div>
-          <div class="kicker">Contact</div>
-          <h2>Hubungi Saya</h2>
-        </div>
-        <p class="page-note">Terbuka untuk bertukar pikiran atau berdiskusi seputar dunia web development.</p>
-      </div>
-      <div class="contact-layout">
-        <div class="contact-main">
-          <div class="kicker">Direct Reach</div>
-          <h3>Ingin Bertanya atau Berdiskusi?</h3>
-          <p>Silakan hubungi saya secara langsung melalui WhatsApp.</p>
-          <a class="btn" href="https://wa.me/6283120264665" target="_blank">Chat via WhatsApp ↗</a>
-        </div>
-        <div class="social-list">
-          <a class="social-link" href="https://www.instagram.com/fydzxz" target="_blank"><span>Instagram (@fydzxz)</span><span>↗</span></a>
-          <a class="social-link" href="https://t.me/FydzSpyder" target="_blank"><span>Telegram (@FydzSpyder)</span><span>↗</span></a>
-          <a class="social-link" href="https://www.tiktok.com/@rafid_bjp01" target="_blank"><span>TikTok (@rafid_bjp01)</span><span>↗</span></a>
-          <a class="social-link" href="https://github.com/FydzHosting" target="_blank"><span>GitHub (FydzHosting)</span><span>↗</span></a>
-        </div>
-      </div>
-    </section>
+    </div></section>
   </main>
 
-  <footer class="wrap">
-    <span>© 2026 FYDZ OFFICIAL.</span>
-    <span>BUILT WITH PASSION & EXPERIMENT</span>
-  </footer>
+  <footer class="wrap"><span>© 2026 Fydz Official.</span><span>Dibuat dengan semangat belajar &amp; eksperimen</span></footer>
 
   <script>
-    /* AUDIO CONTROLLER & AUTOPLAY HANDLER */
-    const audio = document.getElementById('bgAudio');
-    const audioBtn = document.getElementById('audioToggleBtn');
-    const audioStatusText = document.getElementById('audioStatusText');
+    const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-    function playAudio() {
-      audio.play().then(() => {
-        audioBtn.classList.remove('paused');
-        audioStatusText.textContent = "PLAYING";
-      }).catch(() => {
-        audioBtn.classList.add('paused');
-        audioStatusText.textContent = "PAUSED";
-      });
-    }
+    /* AUDIO */
+    const audio = $('#bgAudio'), audioBtn = $('#audioBtn'), audioTxt = $('#audioTxt');
+    const setAudio = on => { audioBtn.classList.toggle('paused', !on); audioTxt.textContent = on ? 'Memutar' : 'Jeda'; };
+    const playAudio = () => audio.play().then(() => setAudio(true)).catch(() => setAudio(false));
+    const firstTap = () => { if (audio.paused) playAudio(); document.removeEventListener('click', firstTap); document.removeEventListener('touchstart', firstTap); };
+    document.addEventListener('click', firstTap); document.addEventListener('touchstart', firstTap);
+    audioBtn.addEventListener('click', e => { e.stopPropagation(); if (audio.paused) playAudio(); else { audio.pause(); setAudio(false); } });
+    playAudio();
 
-    window.addEventListener('load', () => { playAudio(); });
+    /* PEMECAH KATA JUDUL */
+    $$('.split').forEach(el => { el.innerHTML = el.textContent.trim().split(/\s+/).map((w, k) => '<span class="w"><i style="--k:' + k + '">' + w + '</i></span>').join(' '); });
 
-    const enableAudioOnUserInteraction = () => {
-      if (audio.paused) { playAudio(); }
-      document.removeEventListener('click', enableAudioOnUserInteraction);
-      document.removeEventListener('touchstart', enableAudioOnUserInteraction);
-    };
-    document.addEventListener('click', enableAudioOnUserInteraction);
-    document.addEventListener('touchstart', enableAudioOnUserInteraction);
+    /* SOROTAN KARTU (mouse dan titik sentuh) */
+    $$('.card').forEach(c => ['pointermove', 'pointerdown'].forEach(t => c.addEventListener(t, e => {
+      const r = c.getBoundingClientRect(); c.style.setProperty('--x', e.clientX - r.left + 'px'); c.style.setProperty('--y', e.clientY - r.top + 'px');
+    })));
 
-    audioBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      if (audio.paused) {
-        playAudio();
-      } else {
-        audio.pause();
-        audioBtn.classList.add('paused');
-        audioStatusText.textContent = "PAUSED";
-      }
+    /* FORM & FAQ */
+    let topic = 'Tanya-tanya';
+    $$('.opt').forEach(o => o.addEventListener('click', () => { $$('.opt').forEach(x => x.classList.toggle('on', x === o)); topic = o.textContent; }));
+    $('#send').addEventListener('click', () => {
+      const n = $('#fn').value.trim(), m = $('#fm').value.trim(), msg = $('#fmsg');
+      if (!m) { msg.textContent = 'Tulis pesannya dulu ya.'; $('#fm').focus(); return; }
+      msg.textContent = 'Membuka WhatsApp...';
+      open('https://wa.me/6283120264665?text=' + encodeURIComponent('Halo Fydz, saya ' + (n || 'pengunjung') + '. Topik: ' + topic + '.\n\n' + m), '_blank', 'noopener');
     });
+    $$('.q button').forEach(b => b.addEventListener('click', () => {
+      const q = b.parentElement, was = q.classList.contains('open');
+      $$('.q').forEach(x => { x.classList.remove('open'); $('button', x).setAttribute('aria-expanded', 'false'); });
+      if (!was) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+    }));
 
-    /* PRELOADER HIDE */
-    window.addEventListener('load', () => {
-      const preloader = document.getElementById('preloader');
-      setTimeout(() => { preloader.classList.add('fade-out'); }, 1500);
-    });
+    /* TYPING */
+    const words = ["Halo, Saya Fydz Official.", "Web Developer Pemula - Usia 16 Tahun.", "Kelas 10 SMK Teknik Mekanik Industri.", "Membuat Web Tools, Website Store & Web2APK."];
+    const typeEl = $('#typingText'); let wi = 0, ci = 0, del = false;
+    (function type() {
+      const w = words[wi]; ci += del ? -1 : 1; typeEl.textContent = w.slice(0, ci); let d = del ? 28 : 62;
+      if (!del && ci === w.length) { del = true; d = 2200; } else if (del && ci === 0) { del = false; wi = (wi + 1) % words.length; d = 450; }
+      setTimeout(type, d);
+    })();
 
-    /* TYPING ANIMATION (REALISTIS & JUJUR) */
-    const words = [
-      "Halo, Saya Fydz Official.",
-      "Web Developer Pemula - Usia 16 Tahun.",
-      "Kelas 10 SMK Teknik Mekanik Industri.",
-      "Membuat Web Tools, Website Store & Web2APK."
-    ];
-    let wordIndex = 0;
+    /* REVEAL */
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -5% 0px' });
+    function reveal(v) { $$('.rv,.sp,.split', v).forEach(e => { e.classList.remove('in'); io.observe(e); }); }
 
-    function startTypingEffect() {
-      const typeText = document.getElementById("typingText");
-      let currentWord = words[wordIndex];
-      let charIndex = 0;
-
-      function typeChar() {
-        if (charIndex < currentWord.length) {
-          typeText.textContent += currentWord.charAt(charIndex);
-          charIndex++;
-          setTimeout(typeChar, 65);
-        } else {
-          setTimeout(deleteChar, 2200);
-        }
-      }
-
-      function deleteChar() {
-        if (charIndex > 0) {
-          typeText.textContent = currentWord.substring(0, charIndex - 1);
-          charIndex--;
-          setTimeout(deleteChar, 30);
-        } else {
-          wordIndex = (wordIndex + 1) % words.length;
-          setTimeout(startTypingEffect, 400);
-        }
-      }
-      typeChar();
-    }
-    startTypingEffect();
-
-    /* NAVIGATION MANAGER */
-    const menuBtn = document.getElementById('menuBtn');
-    const navPanel = document.getElementById('navPanel');
-    const views = document.querySelectorAll('.view');
-    const navButtons = navPanel.querySelectorAll('[data-view]');
-
-    function showView(name) {
-      const target = document.getElementById(name);
-      if (!target) return;
-      views.forEach(v => v.classList.toggle('active', v.id === name));
-      navButtons.forEach(b => b.classList.toggle('active', b.dataset.view === name));
-      navPanel.classList.remove('open');
-      window.scrollTo({top: 0, behavior: 'smooth'});
+    /* HALAMAN */
+    const links = $$('.dock a'), ind = $('.ind'), wipe = $('#wipe'), names = { home: 'Beranda', about: 'Tentang', projects: 'Proyek', stack: 'Teknologi', contact: 'Kontak' };
+    let curV = $('.view.show'), busy = false;
+    function mark() { links.forEach(l => l.classList.toggle('on', l.dataset.v === curV.id)); const l = $('.dock a.on'); if (l) { ind.style.width = l.offsetWidth + 'px'; ind.style.transform = 'translateX(' + l.offsetLeft + 'px)'; } }
+    function go(name) {
+      const t = document.getElementById(name);
+      if (!t || !t.classList.contains('view') || t === curV || busy) return;
+      busy = true; $('#wipeT').textContent = names[name]; wipe.className = 'wipe in';
       history.replaceState(null, '', name === 'home' ? location.pathname : '#' + name);
+      setTimeout(() => {
+        curV.classList.remove('show'); t.classList.add('show'); curV = t; mark();
+        scrollTo({ top: 0, behavior: 'instant' }); reveal(t); onScroll();
+        wipe.className = 'wipe out'; setTimeout(() => { wipe.className = 'wipe'; busy = false; }, 850);
+      }, 1100);
     }
+    document.addEventListener('click', e => { const el = e.target.closest('[data-v]'); if (el) { e.preventDefault(); go(el.dataset.v); } });
+    addEventListener('hashchange', () => go(location.hash.slice(1) || 'home'));
+    const h0 = location.hash.slice(1);
+    if (h0 && h0 !== 'home' && $('#' + h0)?.classList.contains('view')) { curV.classList.remove('show'); curV = $('#' + h0); curV.classList.add('show'); }
 
-    menuBtn.addEventListener('click', () => navPanel.classList.toggle('open'));
-    navButtons.forEach(b => b.addEventListener('click', () => showView(b.dataset.view)));
-    document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => showView(b.dataset.go)));
-    document.querySelector('.brand').addEventListener('click', () => showView('home'));
+    /* SCROLL */
+    const prog = $('.prog');
+    function onScroll() { const max = document.documentElement.scrollHeight - innerHeight; prog.style.transform = 'scaleX(' + (max > 0 ? scrollY / max : 0) + ')'; }
+    addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', mark);
 
-    const initialView = location.hash.replace('#', '');
-    if (initialView && document.getElementById(initialView)?.classList.contains('view')) {
-      showView(initialView);
-    }
-
-    /* PHYSICS LANYARD */
-    const card = document.getElementById('hangingCard');
-    const lanyardPath = document.getElementById('lanyardPath');
-    const lanyardPathInner = document.getElementById('lanyardPathInner');
-    const lanyardClip = document.getElementById('lanyardClip');
-
-    let isDragging = false;
-    let startX = 0, startY = 0;
-    let posX = 0, posY = 0;
-    let vx = 0, vy = 0;
-    let angle = 0, angVel = 0;
-
-    const stiffness = 0.08;
-    const damping = 0.84;
-
-    function getPointerPos(e) {
-      if (e.touches && e.touches.length > 0) {
-        return { x: e.touches[0].clientX, y: e.touches[0].clientY };
-      }
-      return { x: e.clientX, y: e.clientY };
-    }
-
-    function onStart(e) {
-      if (e.type === 'touchstart' && e.cancelable) e.preventDefault();
-      isDragging = true;
-      const pos = getPointerPos(e);
-      startX = pos.x - posX;
-      startY = pos.y - posY;
-    }
-
-    function onMove(e) {
-      if (!isDragging) return;
-      if (e.cancelable) e.preventDefault();
-
-      const pos = getPointerPos(e);
-      const targetX = pos.x - startX;
-      const targetY = pos.y - startY;
-
-      const clampedX = Math.max(-130, Math.min(130, targetX));
-      const clampedY = Math.max(-20, Math.min(150, targetY));
-
-      vx = clampedX - posX;
-      vy = clampedY - posY;
-      posX = clampedX;
-      posY = clampedY;
-      angVel = vx * 0.12;
-    }
-
-    function onEnd() { isDragging = false; }
-
-    card.addEventListener('mousedown', onStart);
-    window.addEventListener('mousemove', onMove, { passive: false });
-    window.addEventListener('mouseup', onEnd);
-
-    card.addEventListener('touchstart', onStart, { passive: false });
-    window.addEventListener('touchmove', onMove, { passive: false });
-    window.addEventListener('touchend', onEnd);
-
-    function updatePhysics() {
-      if (!isDragging) {
-        let ax = -posX * stiffness;
-        let ay = -posY * stiffness;
-        vx += ax; vy += ay;
-        vx *= damping; vy *= damping;
-        posX += vx; posY += vy;
-
-        let targetAngle = -posX * 0.18;
-        let angAcc = (targetAngle - angle) * 0.1;
-        angVel += angAcc;
-        angVel *= 0.88;
-        angle += angVel;
-      }
-
-      card.style.transform = `translate3d(${posX}px, ${posY}px, 0) rotate(${angle}deg)`;
-
-      let attachX = 150 + posX;
-      let attachY = 110 + posY;
-      let midX = 150 + (posX * 0.45);
-      let midY = 60 + (posY * 0.25);
-
-      let dPathLeft = `M 80 -20 Q ${midX - 20} ${midY} ${attachX} ${attachY}`;
-      let dPathRight = `M 220 -20 Q ${midX + 20} ${midY} ${attachX} ${attachY}`;
-
-      lanyardPath.setAttribute('d', dPathLeft);
-      lanyardPathInner.setAttribute('d', dPathRight);
-      lanyardClip.setAttribute('transform', `translate(${attachX - 12}, ${attachY - 12})`);
-
-      requestAnimationFrame(updatePhysics);
-    }
-
-    requestAnimationFrame(updatePhysics);
+    /* MULAI SETELAH PRELOADER */
+    setTimeout(() => {
+      $('#pre').classList.add('out');
+      setTimeout(() => { document.body.classList.add('ready'); mark(); reveal(curV); onScroll(); }, 650);
+    }, 2100);
   </script>
 </body>
 </html>
